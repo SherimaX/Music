@@ -1,0 +1,2853 @@
+{
+  "summary": {
+    "notes": 88,
+    "shift_mm": 2.42,
+    "contact_counts": {
+      "1_to_1": 8,
+      "2_to_2": 5,
+      "3_to_2": 75
+    },
+    "unshifted_contacts": 243,
+    "shifted_contacts": 168,
+    "minimum_projected_miss_mm": 0.4819303,
+    "errors": []
+  },
+  "manifest_sha256": "2d6585ec070a76962c9770cb8cc63b7e3dff901458174805d3729fcb3b0bb64b",
+  "method": "Installed LOD 0 felt, core and winding triangles at full hammer throw. Horizontal footprint intersection followed by signed vertical gap. A null gap means the surfaces do not overlap in plan. Contacts allow 0.002 mm. Adjacent checks cover the two nearest pitches. No dynamic wool compression or vibration is assumed.",
+  "reference": "https://www.indyptg.org/PTG/SteinwayServiceManuals/Chp1.pdf#page=30",
+  "notes": [
+    {
+      "midi": 21,
+      "strings": 1,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            8.07e-05
+          ],
+          "struck": [
+            1
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            8.07e-05
+          ],
+          "struck": [
+            1
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 22,
+      "strings": 1,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            7.37e-05
+          ],
+          "struck": [
+            1
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            7.37e-05
+          ],
+          "struck": [
+            1
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 23,
+      "strings": 1,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            7.95e-05
+          ],
+          "struck": [
+            1
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            7.95e-05
+          ],
+          "struck": [
+            1
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 24,
+      "strings": 1,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            6.4e-05
+          ],
+          "struck": [
+            1
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            6.4e-05
+          ],
+          "struck": [
+            1
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 25,
+      "strings": 1,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            9.22e-05
+          ],
+          "struck": [
+            1
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            9.22e-05
+          ],
+          "struck": [
+            1
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 26,
+      "strings": 1,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            6.14e-05
+          ],
+          "struck": [
+            1
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            6.14e-05
+          ],
+          "struck": [
+            1
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 27,
+      "strings": 1,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            5.77e-05
+          ],
+          "struck": [
+            1
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            5.77e-05
+          ],
+          "struck": [
+            1
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 28,
+      "strings": 1,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            5.63e-05
+          ],
+          "struck": [
+            1
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            5.63e-05
+          ],
+          "struck": [
+            1
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 29,
+      "strings": 2,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            4.16e-05,
+            4.24e-05
+          ],
+          "struck": [
+            1,
+            2
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            4.16e-05,
+            4.24e-05
+          ],
+          "struck": [
+            1,
+            2
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 30,
+      "strings": 2,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            2.06e-05,
+            2.04e-05
+          ],
+          "struck": [
+            1,
+            2
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            2.06e-05,
+            2.04e-05
+          ],
+          "struck": [
+            1,
+            2
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 31,
+      "strings": 2,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            2.77e-05,
+            3.12e-05
+          ],
+          "struck": [
+            1,
+            2
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            2.77e-05,
+            3.12e-05
+          ],
+          "struck": [
+            1,
+            2
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 32,
+      "strings": 2,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            8.42e-05,
+            8.97e-05
+          ],
+          "struck": [
+            1,
+            2
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            8.42e-05,
+            8.97e-05
+          ],
+          "struck": [
+            1,
+            2
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 33,
+      "strings": 2,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            4.75e-05,
+            4.95e-05
+          ],
+          "struck": [
+            1,
+            2
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            4.75e-05,
+            4.95e-05
+          ],
+          "struck": [
+            1,
+            2
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 34,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            9.91e-05,
+            0.0001018,
+            0.0001009
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            0.4819303,
+            0.0001018,
+            0.0001009
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 35,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            4.1e-06,
+            4.4e-06,
+            6.8e-06
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            0.4960976,
+            4.4e-06,
+            6.8e-06
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 36,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            5.32e-05,
+            5.22e-05,
+            5.05e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            0.5194773,
+            5.22e-05,
+            5.05e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 37,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            6.54e-05,
+            6.9e-05,
+            6.52e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            0.5424157,
+            6.9e-05,
+            6.52e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 38,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            8.2e-05,
+            8.74e-05,
+            8.32e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            0.5592674,
+            8.74e-05,
+            8.32e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": 10.6093518
+        }
+      ]
+    },
+    {
+      "midi": 39,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            6.78e-05,
+            6.6e-05,
+            6.85e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            0.5745354,
+            6.6e-05,
+            6.85e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": 8.8798452
+        }
+      ]
+    },
+    {
+      "midi": 40,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            7.5e-05,
+            7.5e-05,
+            7.52e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            0.5856453,
+            7.5e-05,
+            7.52e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 41,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            4.64e-05,
+            8.26e-05,
+            4.8e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            0.7352574,
+            8.26e-05,
+            4.8e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 42,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            4.94e-05,
+            4.12e-05,
+            3.25e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            0.7645149,
+            4.12e-05,
+            3.25e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 43,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            2.61e-05,
+            4.49e-05,
+            6.35e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            0.8096088,
+            4.49e-05,
+            6.35e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 44,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            5.49e-05,
+            2.28e-05,
+            6.15e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            0.8706754,
+            2.28e-05,
+            6.15e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 45,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            6.36e-05,
+            4.58e-05,
+            9.81e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            0.9872271,
+            4.58e-05,
+            9.81e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 46,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            5.39e-05,
+            0.0001193,
+            0.0001133
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            1.1443991,
+            0.0001193,
+            0.0001133
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 47,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            3.64e-05,
+            4.59e-05,
+            5.44e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            1.3158458,
+            4.59e-05,
+            5.44e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 48,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            4.56e-05,
+            7.93e-05,
+            4.19e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            1.4772237,
+            7.93e-05,
+            4.19e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 49,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            6.21e-05,
+            3.31e-05,
+            7.45e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            1.6627475,
+            3.31e-05,
+            7.45e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 50,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -2.04e-05,
+            7.2e-06,
+            3.46e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            1.9054666,
+            7.2e-06,
+            3.46e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 51,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            4.13e-05,
+            3.98e-05,
+            3.77e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            2.5530151,
+            3.98e-05,
+            3.77e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 52,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            2.79e-05,
+            6.16e-05,
+            2.35e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            3.0501257,
+            6.16e-05,
+            2.35e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 53,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            2.31e-05,
+            3.28e-05,
+            4.26e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            3.3899409,
+            3.28e-05,
+            4.26e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 54,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            6.9e-06,
+            7.4e-06,
+            7.4e-06
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            3.7279605,
+            7.4e-06,
+            7.4e-06
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 55,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            8.21e-05,
+            8.7e-05,
+            2.01e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            7.0562885,
+            8.7e-05,
+            2.01e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 56,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            2.3e-05,
+            5.79e-05,
+            2e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            1.7587283,
+            5.79e-05,
+            2e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 57,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            5.88e-05,
+            9.66e-05,
+            6.02e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            1.8425442,
+            9.66e-05,
+            6.02e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 58,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            7.82e-05,
+            7.8e-05,
+            7.77e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            2.3719006,
+            7.8e-05,
+            7.77e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 59,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -2.09e-05,
+            -1.07e-05,
+            -7e-07
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            2.820621,
+            -1.07e-05,
+            -7e-07
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 60,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            4.2e-06,
+            -3e-06,
+            -1.11e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            3.509729,
+            -3e-06,
+            -1.11e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 61,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -5.59e-05,
+            -2.57e-05,
+            5e-06
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            4.6986196,
+            -2.57e-05,
+            5e-06
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 62,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            6.16e-05,
+            6.32e-05,
+            6.5e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            6.3529811,
+            6.32e-05,
+            6.5e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 63,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            4.59e-05,
+            5e-06,
+            3.65e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            9.5625673,
+            5e-06,
+            3.65e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 64,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -2.34e-05,
+            3.5e-06,
+            -4.16e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            3.5e-06,
+            -4.16e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 65,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            5.1e-05,
+            6.79e-05,
+            8.48e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            6.79e-05,
+            8.48e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 66,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            5.54e-05,
+            6.23e-05,
+            6.92e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            6.23e-05,
+            6.92e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 67,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            2.4e-06,
+            4.52e-05,
+            1.64e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            4.52e-05,
+            1.64e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 68,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            3.34e-05,
+            7.04e-05,
+            3.58e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            7.04e-05,
+            3.58e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 69,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -1.71e-05,
+            -2.78e-05,
+            -3.77e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -2.78e-05,
+            -3.77e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 70,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            8.74e-05,
+            9.6e-05,
+            0.0001054
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            9.6e-05,
+            0.0001054
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 71,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            4.48e-05,
+            9.62e-05,
+            7.48e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            9.62e-05,
+            7.48e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 72,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -1.02e-05,
+            -2.45e-05,
+            -3.87e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -2.45e-05,
+            -3.87e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 73,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            2.99e-05,
+            -7.1e-06,
+            2.76e-05
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -7.1e-06,
+            2.76e-05
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 74,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006501,
+            -0.0006495,
+            -0.000648
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006495,
+            -0.000648
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 75,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0007193,
+            -0.0007497,
+            -0.0007068
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0007497,
+            -0.0007068
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 76,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006149,
+            -0.0005961,
+            -0.0006525
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0005961,
+            -0.0006525
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 77,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.000661,
+            -0.0006624,
+            -0.0006649
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006624,
+            -0.0006649
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 78,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.000607,
+            -0.0006235,
+            -0.0006421
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006235,
+            -0.0006421
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 79,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006884,
+            -0.0006466,
+            -0.0006812
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006466,
+            -0.0006812
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 80,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006548,
+            -0.000696,
+            -0.0006619
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.000696,
+            -0.0006619
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 81,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006113,
+            -0.0005908,
+            -0.0006436
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0005908,
+            -0.0006436
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 82,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006757,
+            -0.0006659,
+            -0.0007306
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006659,
+            -0.0007306
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 83,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006647,
+            -0.0006649,
+            -0.0006675
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006649,
+            -0.0006675
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 84,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006111,
+            -0.0006157,
+            -0.0006204
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006157,
+            -0.0006204
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 85,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006587,
+            -0.0006613,
+            -0.0006703
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006613,
+            -0.0006703
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 86,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006768,
+            -0.0006395,
+            -0.0006768
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006395,
+            -0.0006768
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 87,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006055,
+            -0.0006431,
+            -0.0006138
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006431,
+            -0.0006138
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 88,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006866,
+            -0.000656,
+            -0.0006267
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.000656,
+            -0.0006267
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 89,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006659,
+            -0.0006349,
+            -0.000683
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006349,
+            -0.000683
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 90,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006998,
+            -0.000653,
+            -0.0006767
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.000653,
+            -0.0006767
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 91,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006436,
+            -0.000631,
+            -0.0006906
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.000631,
+            -0.0006906
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 92,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006622,
+            -0.0006654,
+            -0.0006697
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006654,
+            -0.0006697
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 93,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0007357,
+            -0.0006949,
+            -0.0007315
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006949,
+            -0.0007315
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 94,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006607,
+            -0.0006451,
+            -0.0006281
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006451,
+            -0.0006281
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 95,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.00072,
+            -0.0007224,
+            -0.0007275
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0007224,
+            -0.0007275
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 96,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006412,
+            -0.0006715,
+            -0.0006337
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006715,
+            -0.0006337
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 97,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.00071,
+            -0.0006997,
+            -0.0007032
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006997,
+            -0.0007032
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 98,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006843,
+            -0.0006898,
+            -0.0006939
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006898,
+            -0.0006939
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 99,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006234,
+            -0.0006551,
+            -0.0006167
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006551,
+            -0.0006167
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 100,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006797,
+            -0.0006671,
+            -0.000662
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006671,
+            -0.000662
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 101,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006838,
+            -0.0007074,
+            -0.0007408
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0007074,
+            -0.0007408
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 102,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0005929,
+            -0.0006031,
+            -0.0006461
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006031,
+            -0.0006461
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 103,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006231,
+            -0.0006716,
+            -0.0006391
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006716,
+            -0.0006391
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 104,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0007379,
+            -0.0007015,
+            -0.0006666
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0007015,
+            -0.0006666
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 105,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0007278,
+            -0.000715,
+            -0.0007168
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.000715,
+            -0.0007168
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 106,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006634,
+            -0.0007023,
+            -0.0006933
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0007023,
+            -0.0006933
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 107,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0006711,
+            -0.0006507,
+            -0.000683
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0006507,
+            -0.000683
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    },
+    {
+      "midi": 108,
+      "strings": 3,
+      "samples": [
+        {
+          "shift_mm": 0,
+          "gaps_mm": [
+            -0.0007057,
+            -0.0007493,
+            -0.0007639
+          ],
+          "struck": [
+            1,
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        },
+        {
+          "shift_mm": 2.42,
+          "gaps_mm": [
+            null,
+            -0.0007493,
+            -0.0007639
+          ],
+          "struck": [
+            2,
+            3
+          ],
+          "adjacent_min_mm": null
+        }
+      ]
+    }
+  ]
+}

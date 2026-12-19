@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.npz binary
+*.zip binary
+# These inputs are authenticated byte for byte, including any CRLF.
+Recital/Art/Instrument/Stringing_I/Members.json -text -diff
+Recital/Validation/Assembly/* -text -diff
+Recital/Work/Assembly/scene.json -text -diff
+examples/ballade-*.json linguist-generated=true

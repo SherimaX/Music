@@ -1,0 +1,61 @@
+{
+  "release": "pearl-88-20261219",
+  "assets": {
+    "Pearl88.piano.npz": "8197ea4def8e03e69de349547a6c1acf10c216d65eb3fa211cb9f119496e02a9",
+    "Chopin-Ballade-1-Letters.flac": "aa59924fef589f15f1c93bf2b1073aea7ac00ba4c62d5e0f1c3370c20f323b28",
+    "Chopin-Ballade-1-Letters-II.flac": "ebc4f2cff99dc1f4b6a200c7e14f059da92ec99677b5c381b42d2f0938fd833a",
+    "Chopin-Ballade-1-Letters-III.flac": "8f0632d80e6b02b7814ed51785fd23e27ba4536f23f3480b6004a49ae65227e9",
+    "Chopin-Ballade-1-Letters-IV.flac": "8d31e78f6544a6dd43dc6bcebf47e2464a00fd0936e63857deb6c6a4cfc20f68",
+    "Chopin-Ballade-1-Letters-V.flac": "dc48ff3e48d714cb6b3ca3ea0d7b24cf4a7a6f6fdf2f66f1870f8b1f2c598934"
+  },
+  "examples": {
+    "ballade-I.json": {
+      "title": "肖邦第一叙事曲 · 回信",
+      "seconds": 484.994,
+      "attacks": 5021,
+      "plan_sha256": "ff79cc3fe1e26631f6600e49650d3e3a60fc4e7a59c27312d45c2468e196c9fe",
+      "controls_sha256": "b1ebc4b7dc8e08a9f731ee7effbbdfad069d744657efd1ba21fc07d15cb3631f",
+      "asset": "Chopin-Ballade-1-Letters.flac"
+    },
+    "ballade-II.json": {
+      "title": "肖邦第一叙事曲 · 回信 · 再奏",
+      "seconds": 485.009,
+      "attacks": 5021,
+      "plan_sha256": "8c506ea5e3ad4576cafa9102d6e41dc12da7a22bb543c8ffa6a25e99e0160de0",
+      "controls_sha256": "28ce07bd8d49db3fdc4f8e3b94ecc43dbe0363898ee1190fda7deff77dc8dac9",
+      "asset": "Chopin-Ballade-1-Letters-II.flac"
+    },
+    "ballade-III.json": {
+      "title": "肖邦第一叙事曲 · 回信 · 如在当时",
+      "seconds": 509.97,
+      "attacks": 5021,
+      "plan_sha256": "3c7dfe773ed064dab0424de23599929a11e203141353126735d052bef85d7057",
+      "controls_sha256": "602fff14fd5fac6cc9fb4113d593fa0c86d9111399fcf60786db190a81425b4b",
+      "asset": "Chopin-Ballade-1-Letters-III.flac"
+    },
+    "ballade-IV.json": {
+      "title": "肖邦第一叙事曲 · 回信 · 还来得及",
+      "seconds": 486.687,
+      "attacks": 5021,
+      "plan_sha256": "23ba27f8d1e2f824aa44455f6b590aab50735b5acf75cd6284e6fdd20c66756a",
+      "controls_sha256": "723cb02b70ce2082054369cd73846fc841bb4ec307eea57ad510816a768add84",
+      "asset": "Chopin-Ballade-1-Letters-IV.flac"
+    },
+    "ballade-V.json": {
+      "title": "肖邦第一叙事曲 · 回信 · 满座",
+      "seconds": 456.277,
+      "attacks": 5021,
+      "plan_sha256": "5a9e91c0052340e4a08f7b161c78f4f3e5fb1150a0b32488706d8de6ae7325e6",
+      "controls_sha256": "b1e91ee63a80baa34993bfeb60a1d3c5b3e538c7bd9a2ecac96580b8755f30d5",
+      "asset": "Chopin-Ballade-1-Letters-V.flac"
+    },
+    "two-chords.json": {
+      "title": "肖邦第一叙事曲 · 两个强拍",
+      "seconds": 4,
+      "attacks": 8,
+      "plan_sha256": "32959f76d8bdabafbefe9bcc392eeae396234803ccca940def2e264906173711",
+      "controls_sha256": "c55801290778bdaf74aaa045e965806fc240231993d852c734bca4344869519d",
+      "field_sha256": "b8e2e44f201bfbad1d78b71bcd55f74dabb8704be6b01c670c6cd037c5704ab3"
+    }
+  }
+}

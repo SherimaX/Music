@@ -1,0 +1,156 @@
+{
+  "title": "肖邦第一叙事曲 · 两个强拍",
+  "intention": "取第一叙事曲第 106、107 小节两个强拍的四个声部。低音 E 走向 A，B 回 A，D 到升 C，升 G 到 A。各声部提前接触，约在同一时刻击弦。时值和受力是练习用的设定。",
+  "seconds": 4,
+  "bars": [
+    1,
+    2.2
+  ],
+  "notes": [
+    {
+      "bar": 106,
+      "beat": 0,
+      "hand": 1,
+      "key": 40,
+      "role": "E2",
+      "on": 1,
+      "end": 2.04,
+      "press": {
+        "force_n": 4.7,
+        "position_mm": [
+          2,
+          59
+        ],
+        "direction_deg": 175,
+        "angle_deg": 12
+      }
+    },
+    {
+      "bar": 106,
+      "beat": 0,
+      "hand": 0,
+      "key": 71,
+      "role": "B4",
+      "on": 1,
+      "end": 2.04,
+      "press": {
+        "force_n": 2.85,
+        "position_mm": [
+          2,
+          72
+        ],
+        "direction_deg": 90,
+        "angle_deg": 5
+      }
+    },
+    {
+      "bar": 106,
+      "beat": 0,
+      "hand": 0,
+      "key": 74,
+      "role": "D5",
+      "on": 1,
+      "end": 2.04,
+      "press": {
+        "force_n": 3.25,
+        "position_mm": [
+          1,
+          94
+        ],
+        "direction_deg": 0,
+        "angle_deg": 10
+      }
+    },
+    {
+      "bar": 106,
+      "beat": 0,
+      "hand": 0,
+      "key": 80,
+      "role": "G♯5",
+      "on": 1,
+      "end": 2.04,
+      "press": {
+        "force_n": 3.75,
+        "position_mm": [
+          0,
+          87
+        ],
+        "direction_deg": 178,
+        "angle_deg": 14
+      }
+    },
+    {
+      "bar": 107,
+      "beat": 0,
+      "hand": 1,
+      "key": 45,
+      "role": "A2",
+      "on": 2.2,
+      "end": 3.32,
+      "press": {
+        "force_n": 4,
+        "position_mm": [
+          0,
+          52
+        ],
+        "direction_deg": 185,
+        "angle_deg": 8
+      }
+    },
+    {
+      "bar": 107,
+      "beat": 0,
+      "hand": 0,
+      "key": 69,
+      "role": "A4",
+      "on": 2.2,
+      "end": 3.32,
+      "press": {
+        "force_n": 2.4,
+        "position_mm": [
+          0,
+          75
+        ],
+        "direction_deg": 92,
+        "angle_deg": 9
+      }
+    },
+    {
+      "bar": 107,
+      "beat": 0,
+      "hand": 0,
+      "key": 73,
+      "role": "C♯5",
+      "on": 2.2,
+      "end": 3.32,
+      "press": {
+        "force_n": 2.95,
+        "position_mm": [
+          0,
+          91
+        ],
+        "direction_deg": 0,
+        "angle_deg": 15
+      }
+    },
+    {
+      "bar": 107,
+      "beat": 0,
+      "hand": 0,
+      "key": 81,
+      "role": "A5",
+      "on": 2.2,
+      "end": 3.32,
+      "press": {
+        "force_n": 3.7,
+        "position_mm": [
+          0,
+          79
+        ],
+        "direction_deg": 172,
+        "angle_deg": 6
+      }
+    }
+  ],
+  "composer": "Frédéric Chopin"
+}

@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>触键的角度 · Pearl 88</title>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#f3f1e9;--paper:#fffefa;--line:#deded3;--ink:#192e2c;--mute:#52665f;--accent:#a33b20;--jade:#176c63;--wash:#e6efeb;--font:Georgia,"Songti SC",SimSun,serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1100px,94vw);margin:auto;padding:26px 0}header,.row,.spread,.flex,.buttons{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,.spread{justify-content:space-between}header{margin-bottom:18px;align-items:end}h1,h2,h3,p{margin:0}h1,h2{font-family:var(--font);font-weight:500}
+h1{font-size:clamp(32px,4vw,46px);letter-spacing:.035em;line-height:1.28}h2{font-size:23px}h3{font-weight:500;font-size:15px}
+.eyebrow{color:var(--jade);font-size:11px;font-weight:650;letter-spacing:.18em;margin:0 0 5px}p,.small,footer{font-size:13px;color:var(--mute)}p{line-height:1.75}
+button,select{color:var(--ink);background:var(--paper);border:1px solid #c8d0c8;border-radius:6px;padding:8px 12px;font:inherit;font-size:13px;cursor:pointer}button:hover,button.active,button[aria-pressed=true]{color:var(--jade);background:var(--wash);border-color:var(--jade)}
+button.primary{background:var(--jade);color:white;border-color:var(--jade)}button.primary:hover{background:#10594f}
+button:disabled{opacity:.48;cursor:default}#matchMessage{margin:5px 0;color:var(--teal,#18655B)}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #d08957;outline-offset:3px}
+.cards{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;align-items:stretch}.paper{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:22px 24px}
+.hair{height:1px;background:var(--line);margin:17px 0}.spaced{margin:10px 0}.keyname{font:24px var(--font);color:var(--jade)}
+#keyboard{display:block;width:100%;height:auto;max-height:265px;touch-action:none;cursor:crosshair;user-select:none;border-radius:6px;margin:12px 0 6px}
+#side{width:100%;display:block}svg text{font-family:system-ui,"Microsoft YaHei",sans-serif}#scrub{flex:1;min-width:80px}
+label{font-size:14px;font-weight:550}.axis{margin-top:13px}.axis .spread{align-items:baseline;gap:5px}
+output,b,.measure{font:18px var(--font);color:var(--jade);font-variant-numeric:lining-nums tabular-nums}
+input[type=range]{width:100%;margin:3px 0;display:block;accent-color:var(--jade);height:23px;cursor:pointer}
+.sub{color:var(--mute);font-size:12px}.float{display:flex;align-items:center;justify-content:space-between;gap:5px}
+#presets{gap:5px}#presets button{padding:6px 9px}.hero{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;align-items:center}
+.vitals{display:grid;grid-template-columns:1fr 1fr;margin:15px 0;gap:16px}.vitals>div{border-top:1px solid var(--line);padding-top:10px}
+.num{font:38px/1.3 var(--font);color:var(--ink);letter-spacing:-.02em;font-variant-numeric:lining-nums tabular-nums}
+.unit{font:13px system-ui,"Microsoft YaHei";margin-left:5px;color:var(--mute)}
+#status{padding:3px 9px;background:var(--wash);color:var(--jade);border-radius:6px;font-size:13px}#status.warn{background:#f7e5da;color:var(--accent)}
+#hint{min-height:44px}#hint.warn{color:var(--accent)}.mint{background:var(--wash);padding:10px 12px;border-radius:5px;font-size:13px}
+#previous{margin-top:11px;color:var(--accent)}#previous:empty{display:none}.axis section{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#exercise,details{margin-top:16px}#exercise p{margin:8px 0}.chords{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+#switcher{margin-bottom:12px;gap:6px}#switcher[hidden]{display:none}
+#switcher button{padding:6px 10px}#context{margin-top:10px}#context p{color:var(--ink)}
+#back{color:var(--jade);border:0;padding:4px 0;background:transparent;text-decoration:underline;text-underline-offset:3px}
+.bar s{position:absolute;height:19px;width:2px;top:-5px;background:#657975}
+.one.changed .bar i{background:#bb7948}.one.changed .small{color:var(--accent)}
+.chord{padding:4px 0 0}.one{display:grid;grid-template-columns:55px 1fr 86px;align-items:center;gap:10px;margin:10px 0}
+.one button{padding:4px 8px}.bar{position:relative;width:100%;background:#f1f2eb;height:9px;border-radius:2px}.bar i{position:absolute;background:var(--jade);height:100%;border-radius:2px}.bar i:after{content:'';position:absolute;right:-2px;top:-2px;height:13px;width:4px;background:var(--accent)}
+details summary{cursor:pointer}pre{border-radius:6px;padding:12px;background:#eef2ec;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}
+footer{margin:18px 0 0;line-height:1.85}#exampleControls{gap:4px}#exampleControls button{padding:7px 10px}
+@media(max-width:810px){main{width:min(94vw,580px);padding:18px 0}.cards,.chords{grid-template-columns:1fr;gap:12px}.paper{padding:16px}.sub{font-size:11px}.one{margin:8px 0}header{gap:6px}.vitals{margin:10px 0}.num{font-size:32px}h2{font-size:21px}#hint{min-height:0}.axis{margin-top:12px}.hair{margin:13px 0}}
+@media(max-width:440px){.paper{padding:14px 13px}.sub{font-size:10px}.keyname{font-size:21px}.row,.spread,.flex,.buttons{gap:6px}button,select{padding:7px 9px}#presets button{padding:5px 7px}.axis section{gap:12px}.one{gap:6px}p{font-size:12px}.num{font-size:30px}}
+</style></head>
+<body><main>
+<header><div><div class="eyebrow">RECITAL　/　PEARL 88　 ·　静默练习</div><h1>触键的角度</h1></div>
+<p>在键面上拖动红点，再改变施力的方向和角度。<br>这里只演示琴键运动，所有计算都在本机完成。</p></header>
+<div class="cards">
+<div class="paper">
+<div class="spread"><h2>力落在哪里</h2><div class="row"><span id="keyname" class="keyname"></span><select id="key" aria-label="琴键"></select></div></div>
+<svg id="keyboard" viewBox="0 0 504 249" role="img" aria-label="俯视键盘。键盘用户可通过下方滑块更改落点"></svg>
+<div class="spread sub"><span>键前缘　0 mm</span><span>高音方向向右　→</span></div>
+<div class="axis"><section>
+<div><div class="spread"><label for="x">左右</label><output id="xOut"></output></div><input id="x" type="range" min="-11.35" max="11.35" step="any"><div class="sub">以本键中线为零</div></div>
+<div><div class="spread"><label for="y">距前缘</label><output id="yOut"></output></div><input id="y" type="range" min="0" max="149" step="any"><div class="sub">从白键前缘向里量</div></div>
+</section></div>
+<div class="hair"></div>
+<div class="spread"><h3>琴键侧面</h3><span class="small" id="progress"></span></div>
+<svg id="side" viewBox="0 0 504 146" role="img" aria-label="红色是从侧面看见的力，琴键绕右侧支点转动"></svg>
+<div class="row"><button id="run">慢放键程</button><input type="range" id="scrub" min="0" max="1000" value="1000" step="1" aria-label="从触键到脱进的时间位置"></div>
+<p id="angleInfo" class="spaced"></p>
+</div>
+<div class="paper">
+<div class="hero"><h2>从触键到击弦</h2><span id="status"></span></div>
+<div class="vitals" aria-live="polite">
+<div><div class="sub">触键到击弦的时间</div><span class="num" id="delay"></span><span class="unit">ms</span></div>
+<div><div class="sub">击弦时槌速</div><span class="num" id="speed"></span><span class="unit">m/s</span></div>
+</div>
+<div class="mint" id="hint"></div>
+<div class="axis"><div class="spread"><label for="force">力的大小</label><output id="forceOut"></output></div>
+<input id="force" type="range" min="0" max="18" step=".001"><div class="float sub"><span>0 N</span><span>18 N</span></div></div>
+<div class="axis"><div class="spread"><label for="direction">施力的水平朝向</label><output id="directionOut"></output></div>
+<input id="direction" type="range" min="-180" max="180" step="1"><div class="float sub"><span>朝自己</span><span>向左</span><span>朝琴里</span><span>向右</span><span>朝自己</span></div></div>
+<div class="axis"><div class="spread"><label for="angle">偏离垂直的角度</label><output id="angleOut"></output></div>
+<input id="angle" type="range" min="0" max="90" step="1"><div class="float sub"><span>0°　垂直向下</span><span>90°　水平</span></div></div>
+<div class="hair"></div>
+<div class="row" id="presets"><span class="small">同样 2 N</span><button data-p="0">前段</button><button data-p="1">靠里</button><button data-p="2">内推</button><button data-p="3">回带</button><button data-p="4">空击</button></div>
+<div class="row spaced"><button class="primary" id="pin">记下这一次</button><button id="match" disabled>保持原槌速</button><button id="reset">恢复起点</button></div>
+<p id="matchMessage" aria-live="polite"></p>
+<div id="previous"></div>
+<div id="context" class="mint" hidden><p id="phraseChange"></p><button id="back">回到和弦图</button></div>
+<p id="moments"></p>
+</div>
+</div>
+<section id="exercise" class="paper" hidden>
+<div class="row" id="switcher" hidden><button id="openExcerpt">演奏原句</button><button id="openExercise">和声练习</button></div>
+<div class="spread"><h2 id="exerciseTitle"></h2><div class="row" id="exampleControls"><button id="asPlayed" hidden>按原句起手</button><button aria-pressed="true" id="syncFingers">同时触键</button><button aria-pressed="false" id="syncHammers">同时击弦</button></div></div>
+<p id="intention"></p><div class="chords" id="chords"></div>
+<p id="legend"></p>
+</section>
+<details class="paper"><summary>查看当前输入和计算约定</summary>
+<pre id="json"></pre><button id="copy">复制输入</button>
+<p class="spaced">横向位置以键中心为零，向右为正。纵向位置统一从白键前缘向琴里量。施力方向 0° 指向琴里，90° 指向高音，−90° 指向低音，180° 指向演奏者。倾角从垂直向下量。垂直按键时改变水平方向没有作用。</p>
+<p>琴键从静止开始，力的大小和方向保持不变，压力中心跟着键面移动。模型只取平坦的键面，黑键避开圆肩。摩擦系数设为 0.54，超过限度后只估算能传递的切向力。模型没有追踪皮肤滑动、手指关节或肌肉的运动。</p>
+<p class="spaced">运动由琴键转轴方向的力矩驱动，另外两个方向的力矩由导向结构承受。侧视图画出施力在侧面的投影，灰线为起始位置。键程止于脱进或中途停下的位置。击弦时间还包括脱进后琴槌飞行的时间。</p>
+</details>
+<footer>数值来自 Pearl 88 的简化击弦机构，供比较触键选择。这里没有采集真琴或人体数据，也没有录制声音。</footer>
+</main>
+<script>
+"use strict";
+const D=/*GEOMETRY*/null;
+
+function solve(D, state) {
+  const {key, force_n:force, position_mm:[x,y], direction_deg, angle_deg} = state;
+  const k = D.keys[key], [mass,bias,drag] = k.action;
+  const a = angle_deg*Math.PI/180, d = direction_deg*Math.PI/180;
+  const fx=force*Math.sin(a)*Math.sin(d), fy=force*Math.sin(a)*Math.cos(d), fz=-force*Math.cos(a);
+  function at(z) {
+    const r=z*k.rate, sn=Math.sin(r), cs=Math.cos(r);
+    const normal=Math.max(0,fy*sn-fz*cs), tangential=fy*cs+fz*sn;
+    const shear=Math.hypot(fx,tangential), limited=shear>D.mu*normal;
+    const share=limited ? D.mu*normal/shear : 1;
+    const torque=(k.pivot-y)*normal-k.h*tangential*share;
+    return {torque, normal, guideY:k.h*fx*share+x*normal, guideZ:(x*tangential+(k.pivot-y)*fx)*share,
+            f:torque*k.rate, limited};
+  }
+  const start=at(0), points=[[0,0]];
+  let v=0, t=0, depth=0, work=0, limited=start.limited;
+  function result(status,hit=0,delay=null) {
+    const end=at(depth);
+    return {status,hit,delay,points,work,angle:depth*k.rate*180/Math.PI,
+            velocity:hit>0?51.8+29.85*Math.log2(hit):null,limited:limited||end.limited,start,fx,fy,fz};
+  }
+  if(start.f<=bias) return result('at_rest');
+  function advance(end){
+    const dz=(end-depth)*.001, mid=(end+depth)/2, load=at(mid);
+    const net=load.f-bias-.109*mid/D.off, half=dz*drag/(2*mass);
+    return [Math.sqrt(Math.max(0,(v-half)**2+2*dz*net/mass))-half,load];
+  }
+  for(let i=1;i<=D.n;i++){
+    let target=D.off*(i/D.n)**2, [next,load]=advance(target);
+    const stopped=next<=0;
+    if(stopped){
+      if(v===0) return result('stalled');
+      let low=depth, high=target;
+      for(let j=0;j<38;j++){
+        const mid=(low+high)/2;
+        if(advance(mid)[0]<=0) high=mid; else low=mid;
+      }
+      target=high;
+      load=advance(target)[1];
+      next=0;
+    }
+    t+=2*(target-depth)/(next+v);
+    work+=(target-depth)*load.f;
+    depth=target;v=next;limited=limited||load.limited;
+    points.push([t,depth]);
+    if(stopped) return result('stalled');
+  }
+  const launch=v*D.ratio, free=launch**2-2*D.g*D.flight;
+  if(free<=0) return result('short_flight');
+  const hit=Math.sqrt(free);
+  return result('strike',hit,t+2000*D.flight/(launch+hit));
+}
+
+const $=k=>document.getElementById(k);
+const fmt=(v,n=1)=>v==null?'—':Number(v).toFixed(n);
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+const presets=[[25,0,0],[105,0,0],[25,0,20],[25,180,20],[105,0,60]];
+const defaults=i=>({key:60,force_n:2,position_mm:[0,presets[i][0]],direction_deg:presets[i][1],angle_deg:presets[i][2]});
+const text=(x,y,s,fill='#52665f',anchor='start',size=13)=>`<text x="${x}" y="${y}" text-anchor="${anchor}" font-size="${size}" fill="${fill}">${s}</text>`;
+const line=(x,y,u,v,color,width=1,rest='')=>`<line x1="${x}" y1="${y}" x2="${u}" y2="${v}" stroke="${color}" stroke-width="${width}" stroke-linecap="round" ${rest}/>`;
+const marker=name=>`<defs><marker id="${name}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="5" orient="auto-start-reverse"><path d="M0,0L10,5L0,10Z" fill="#b74727"/></marker></defs>`;
+let state=defaults(0), current, pinned=null, animation=null, dragging=false, view;
+let excerpt=!!D.excerpt, mode=excerpt?'written':'fingers', selected=null;
+for(const [key,k] of Object.entries(D.keys)){
+  const o=document.createElement("option");o.value=key;o.textContent=k.label+"　·　"+key;$("key").appendChild(o);
+}
+function caps(){
+  const k=D.keys[state.key], [x,y]=state.position_mm;
+  const ymin=k.caps[0][2], ymax=k.caps.at(-1)[3], ty=clamp(y,ymin,ymax);
+  const [lo,hi]=k.caps[Number(!k.raised && ty>=D.tail)];
+  state.position_mm=[clamp(x,lo,hi),ty];
+  for(const [id,a,b,v] of [['x',lo,hi,state.position_mm[0]],['y',ymin,ymax,ty]]){
+    $(id).min=a;$(id).max=b;$(id).value=v;
+  }
+}
+function keyboard(){
+  const k0=D.keys[state.key];
+  const start=dragging&&view?view.start:clamp(Math.round(k0.x/D.width)-6,D.keys[21].x/D.width,D.keys[108].x/D.width-12);
+  const scale=504/(13*D.width), left=(start-.5)*D.width;
+  const X=w=>(w-left)*scale, Y=y=>247-y*scale;
+  view={start,left,scale};
+  let g=marker("pointer")+'<rect width="504" height="249" fill="#233733"/>';
+  for(const raised of [0,1]){
+    for(const [i,k] of Object.entries(D.keys)){
+      if(k.raised!==raised || X(k.x)<-16 || X(k.x)>520)continue;
+      const active=+i===state.key;
+      const w=(raised?D.bw:D.width-.8)*scale;
+      const c=active?(raised?"#176c63":"#c1ded3"):(raised?"#243732":"#fbfaf4");
+      const y=Y(raised?D.sharp:0);
+      g+=`<rect rx="2" x="${X(k.x)-w/2}" y="1" width="${w}" height="${y}" fill="${c}"/>`;
+      if (raised) {
+        g+=line(X(k.x)-w/2+3,6,X(k.x)-w/2+3,y-7,active?'#89bda8':'#52615e',1.4);
+        g+=line(X(k.x)-w/2+3,y-6,X(k.x)+w/2-3,y-6,active?'#89bda8':'#52615e',1);
+      } else if(active||k.label[0]==='C'){
+        g+=text(X(k.x),237,k.label,active?'#11594d':'#657b72','middle',12);
+      }
+    }
+  }
+  const cx=X(k0.x+state.position_mm[0]), cy=Y(state.position_mm[1]);
+  for(const [lo,hi,a,b] of k0.caps)g+=`<rect x="${X(k0.x+lo)}" y="${Y(b)}" width="${(hi-lo)*scale}" height="${(b-a)*scale}" fill="#57af96" opacity=".22"/>`;
+  const len=Math.max(.05,state.force_n), dx=current.fx/len*58, dy=-current.fy/len*58;
+  if(Math.hypot(dx,dy)>1){
+    g+=line(cx,cy,cx+dx,cy+dy,'white',4.5);
+    g+=line(cx,cy,cx+dx,cy+dy,'#b74727',2.6,'marker-end="url(#pointer)"');
+  }
+  g+=`<circle cx="${cx}" cy="${cy}" r="7.2" fill="#b74727" stroke="white" stroke-width="2.4"/>`;
+  $("keyboard").innerHTML=g;
+}
+function side(){
+  const p=current.points;
+  const t=Number($("scrub").value)/1000*p.at(-1)[0];
+  let depth=0;
+  for(let i=1;i<p.length;i++){
+    if(t<=p[i][0]){
+      const [t0,z0]=p[i-1], [t1,z1]=p[i];
+      depth=z0+(z1-z0)*(t-t0)/(t1-t0);break;
+    }
+  }
+  const k=D.keys[state.key], sc=1.36, q=k.rate*depth, sn=Math.sin(q), cs=Math.cos(q);
+  const px=48+k.pivot*sc, py=117;
+  const point=(y,h)=>[px+((y-k.pivot)*cs-h*sn)*sc,py-((y-k.pivot)*sn+h*cs)*sc];
+  const pt=point(state.position_mm[1],k.h);
+  const front=k.raised?D.sharp:0, y0=py-k.h*sc;
+  const path=[[front,k.h],[D.white,k.h],[D.white,17],[k.pivot+20,17],[k.pivot+20,0],[front,0]].map(([u,v])=>point(u,v).join(',')).join(' ');
+  let g=marker('vector');
+  g+=`<polygon points="${path}" fill="${k.raised?'#385951':'#d3e5dc'}" stroke="#236359" stroke-width="1.5"/>`;
+  g+=line(48+sc*front,y0,48+sc*D.white,y0,"#748780",1,'stroke-dasharray="4 4"');
+  g+=`<path d="M${px-11} 134L${px} 117L${px+11} 134Z" fill="#315c52"/><circle cx="${px}" cy="117" r="4" fill="#fff" stroke="#315c52" stroke-width="2"/>`;
+  g+=text(px,82,"支点","#335e55","middle",14)+text(40+sc*front,115,"前缘","#52665f","end",13);
+  const m=Math.max(.05,state.force_n), vx=43*current.fy/m, vy=-43*current.fz/m;
+  const X=pt[0]-vx,Y=pt[1]-vy;
+  if(Math.hypot(vx,vy)>1){
+    g+=line(X,Y,pt[0],pt[1],"#b74727",2.8,'marker-end="url(#vector)"');
+    g+=text(315,31,'向下 '+fmt(-current.fz,2)+' N','#9f391c','start',14);
+    g+=text(315,54,(current.fy<-.0001?'朝自己 ':'向里 ')+fmt(Math.abs(current.fy),2)+' N','#9f391c','start',14);
+  }
+  g+=`<circle r="4.2" fill="#ac3e1e" cx="${pt[0]}" cy="${pt[1]}"/>`;
+  $("side").innerHTML=g;
+  $("progress").textContent=fmt(t)+' ms　·　转角 '+fmt(q*180/Math.PI,2)+'°';
+}
+function display(r){
+  return r.delay==null?({short_flight:"未够到弦",stalled:"中途停住",at_rest:"琴键未动"})[r.status]:fmt(r.delay)+' ms　/　'+fmt(r.hit,3)+' m/s';
+}
+function delta(){
+  $('match').disabled=!pinned||pinned.result.hit<=0;
+  $('matchMessage').textContent=!pinned?'先记下一次击弦，改变落点或角度，再点「保持原槌速」反算用力。':pinned.result.hit<=0?'这一次没有击弦，请先记下一次有效击弦。':'';
+  if(!pinned){$('previous').textContent='';return;}
+  let v='上次 '+D.keys[pinned.state.key].label+'　'+display(pinned.result);
+  const signed=(n,d=1)=>(n>0?'+':'')+fmt(n,d);
+  if(pinned.result.delay!=null&&current.delay!=null) v+='。本次相差 '+signed(current.delay-pinned.result.delay)+' ms，槌速相差 '+signed(current.hit-pinned.result.hit,3)+' m/s。';
+  $('previous').textContent=v;
+}
+function stop(){
+  if(animation!=null)cancelAnimationFrame(animation);
+  animation=null;
+  $('run').textContent="慢放键程";
+}
+function redraw(){
+  stop();caps();
+  const k=D.keys[state.key];
+  $('key').value=state.key;$('keyname').textContent=k.label;
+  $('force').value=state.force_n;$('direction').value=state.direction_deg;$('angle').value=state.angle_deg;
+  $('xOut').textContent=fmt(state.position_mm[0])+' mm';$('yOut').textContent=fmt(state.position_mm[1])+' mm';
+  $('directionOut').textContent=fmt(state.direction_deg,0)+'°';$('angleOut').textContent=fmt(state.angle_deg,0)+'°';
+  $('forceOut').textContent=fmt(state.force_n,3)+' N';
+  current=solve(D,state);
+  const limited=current.limited, s=current.status, range=current.velocity>127 || current.velocity!==null&&current.velocity<=0;
+  $('delay').textContent=fmt(current.delay);
+  $('speed').textContent=fmt(current.delay==null?null:current.hit,3);
+  $('status').textContent=s==='strike'?(range?'超出演奏范围':limited?'摩擦受限':'可以击弦'):display(current);
+  const warn=limited||s!=='strike'||range;
+  $('status').classList.toggle('warn',warn);
+  const hint=({strike:'触键后 '+fmt(current.points.at(-1)[0])+' 毫秒脱进，琴槌再飞行 '+fmt(current.delay-current.points.at(-1)[0],2)+' 毫秒到弦。',short_flight:'琴键到了脱进位置，琴槌飞行的速度仍不足以到弦。',stalled:'键动了一段，随后停住。没有到达脱进位置。',at_rest:'这股力没能克服琴键初始的阻力。'})[s];
+  $('hint').textContent=hint+(limited?' 切向力已到摩擦上限，滑动后的落点未知。':'')+(range?' 超出当前琴的演奏范围。':'');
+  $('hint').classList.toggle('warn',warn);
+  $('moments').textContent='起始驱动力矩 '+fmt(current.start.torque)+' N·mm，导向结构承担的力矩分量为 '+fmt(current.start.guideY)+' 和 '+fmt(current.start.guideZ)+' N·mm。';
+  $('angleInfo').textContent='红箭头是施力的侧面投影。施力偏角 '+fmt(state.angle_deg,0)+'°，这次琴键转过 '+fmt(current.angle,2)+'°。'+(state.angle_deg===0?'垂直按下时，换方向也一样。':'');
+  $('scrub').value=1000;$('run').disabled=current.points.length===1;
+  $('json').textContent=JSON.stringify({key:state.key,press:{force_n:state.force_n,position_mm:state.position_mm,direction_deg:state.direction_deg,angle_deg:state.angle_deg}},null,2);
+  $('copy').textContent='复制输入';
+  for(const b of $("presets").querySelectorAll('button')){
+    const v=defaults(+b.dataset.p);
+    b.setAttribute('aria-pressed',String(v.key===state.key && v.force_n===state.force_n && v.position_mm[1]===state.position_mm[1] && v.position_mm[0]===state.position_mm[0] && v.angle_deg===state.angle_deg && v.direction_deg===state.direction_deg));
+  }
+  keyboard();side();delta();
+  if(selected && selected.row.key!==state.key)selected=null;
+  phraseResult();showChords();
+}
+
+
+function pointer(e,choose){
+  const p=new DOMPoint(e.clientX,e.clientY).matrixTransform($('keyboard').getScreenCTM().inverse());
+  const w=view.left+p.x/view.scale,y=clamp((247-p.y)/view.scale,0,D.white);
+  if(choose){
+    const target=Object.keys(D.keys).find(i=>D.keys[i].raised&&y>=D.sharp&&Math.abs(w-D.keys[i].x)<=D.bw/2) ||
+                 Object.keys(D.keys).find(i=>!D.keys[i].raised&&Math.abs(w-D.keys[i].x)<=D.width/2);
+    if(!target)return;
+    state.key=+target;
+  }
+  state.position_mm=[Math.round((w-D.keys[state.key].x)*10)/10,Math.round(y*10)/10];
+  redraw();
+}
+$('keyboard').addEventListener('pointerdown',e=>{
+  if(!e.isPrimary||e.button!==0)return;
+  dragging=true;$('keyboard').setPointerCapture(e.pointerId);pointer(e,true);
+});
+$('keyboard').addEventListener('pointermove',e=>{if(dragging&&e.isPrimary)pointer(e,false)});
+$('keyboard').addEventListener('lostpointercapture',()=>{dragging=false;keyboard()});
+$('key').onchange=e=>{state.key=+e.target.value;state.position_mm[0]=0;if(D.keys[state.key].raised&&state.position_mm[1]<60)state.position_mm[1]=85;redraw()};
+for(const [id,prop] of Object.entries({force:'force_n',direction:'direction_deg',angle:'angle_deg'})){
+  $(id).oninput=e=>{state[prop]=+e.target.value;redraw()};
+}
+['x','y'].forEach((id,j)=>$(id).oninput=e=>{state.position_mm[j]=Math.round(+e.target.value*10)/10;redraw()});
+$('run').onclick=()=>{
+  if(animation!=null){stop();return;}
+  let start=null;
+  function tick(time){
+    if(start===null)start=time;
+    const elapsed=Math.min((time-start)/1.65,1000);
+    $('scrub').value=elapsed;side();
+    if(elapsed<1000)animation=requestAnimationFrame(tick);else stop();
+  }
+  $('run').textContent='暂停';animation=requestAnimationFrame(tick);
+};
+$('scrub').oninput=()=>{stop();side()};
+$('pin').onclick=()=>{pinned={state:JSON.parse(JSON.stringify(state)),result:current};delta()};
+$('match').onclick=()=>{
+  if(!pinned||pinned.result.hit<=0)return;
+  const desired=pinned.result.hit;
+  let lo=0,hi=18;
+  const test=f=>solve(D,{...state,force_n:f}).hit;
+  if(test(hi)<desired){
+    $('matchMessage').textContent='按当前方向、角度和落点，18 N 以内达不到记下的槌速。';
+    return;
+  }
+  for(let i=0;i<33;i++){
+    const mid=(lo+hi)*.5;
+    if(test(mid)<desired)lo=mid;else hi=mid;
+  }
+  if(Math.abs(test(hi)-desired)>1e-6*Math.max(1,desired)){
+    $('matchMessage').textContent='该目标低于当前模型可分辨的槌速。';
+    return;
+  }
+  state.force_n=hi;redraw();
+  $('matchMessage').textContent='要达到 '+fmt(desired,3)+' m/s，这里需要 '+fmt(hi,3)+' N。'+
+    (current.limited?'已达到摩擦上限，结果仅供参考。':'仅改变力的大小。');
+};
+$('reset').onclick=()=>{state=defaults(0);pinned=null;selected=null;redraw()};
+for(const b of $('presets').querySelectorAll('button'))b.onclick=()=>{state=defaults(+b.dataset.p);selected=null;redraw()};
+$('copy').onclick=async()=>{
+  try{await navigator.clipboard.writeText($('json').textContent);$('copy').textContent='已复制'}
+  catch(e){
+    const range=document.createRange();range.selectNodeContents($('json'));
+    const sel=window.getSelection();sel.removeAllRanges();sel.addRange(range);$('copy').textContent='已选中，请复制';
+  }
+};
+// A note can be tried in isolation. Change its travel time in the chart,
+// keeping the notated chord and original impact markers available.
+function phraseResult(){
+  $('context').hidden=!selected;
+  if(!selected)return;
+  const {row,chord}=selected;
+  const line='第 '+chord.bar+' 小节 '+D.keys[row.key].label+'　';
+  const diff=current.delay-row.t;
+  $('phraseChange').textContent=line+(current.delay==null?
+    '这次没有击弦。再点同一个音名可还原。':
+    Math.abs(diff)<.05?'触键用时与原来相差不到 0.05 ms。试着改一下角度。':
+    '起手时间不变，击弦会'+(diff>0?'推迟':'提前')+' '+fmt(Math.abs(diff))+' ms。想让这声落在原处，这一指就要'+(diff>0?'早':'晚')+' '+fmt(Math.abs(diff))+' ms 起手。');
+}
+function tryNote(chord,row){
+  selected={chord,row};
+  state=JSON.parse(JSON.stringify({key:row.key,...row.press}));
+  state.direction_deg=((state.direction_deg%360)+540)%360-180;
+  pinned={state:JSON.parse(JSON.stringify(state)),result:solve(D,state)};
+  redraw();
+  $('keyboard').scrollIntoView({block:'center',behavior:'instant'});
+}
+function chart(chord){
+  const rows=chord.rows.map(row=>{
+    const t=selected?.row===row?current.delay:row.t;
+    const start=mode==='written'?row.at-row.t:mode==='hammers'?-(t??row.t):0;
+    return {row,t,start,end:t==null?null:start+t};
+  });
+  const live=rows.filter(v=>v.end!=null);
+  const first=Math.min(0,...rows.map(v=>v.start));
+  const last=Math.max(0,...live.map(v=>v.end),...(mode==='written'?rows.map(v=>v.row.at):[]));
+  const contacts=live.map(v=>v.start), strikes=live.map(v=>v.end);
+  const span=seq=>seq.length?Math.max(...seq)-Math.min(...seq):0;
+  return {rows,first,last,maxStart:Math.max(...contacts),span:span(mode==='hammers'?contacts:strikes),lost:live.length<rows.length};
+}
+function showChords(){
+  const ex=excerpt?D.excerpt:D.exercise;
+  if(!ex)return;
+  const written=mode==='written', match=mode==='hammers';
+  $('exercise').hidden=false;
+  $('switcher').hidden=!D.exercise||!D.excerpt;
+  $('openExercise').setAttribute('aria-pressed',String(!excerpt));
+  $('openExcerpt').setAttribute('aria-pressed',String(excerpt));
+  $('exerciseTitle').textContent=ex.title;
+  $('intention').textContent=ex.intention;
+  $('legend').textContent='绿线从触键到击弦，红色短线是击弦时刻。'+
+    (written?'右侧时间从各和弦原来的第一次击弦算起。':'同时触键时显示各音用时，同时击弦时显示各指比最晚一指提前多久起手。')+
+    '点音名可试改一音，再点一次还原。'+(written?'改动后，灰线标出原来的击弦时刻。':'');
+  $('asPlayed').hidden=!excerpt;
+  $('asPlayed').setAttribute('aria-pressed',String(written));
+  $('syncFingers').setAttribute('aria-pressed',String(mode==='fingers'));
+  $('syncHammers').setAttribute('aria-pressed',String(match));
+  $('chords').replaceChildren();
+  const charts=ex.chords.map(chart);
+  const windowMs=Math.max(1,...charts.map(c=>c.last-c.first));
+  ex.chords.forEach((chord,index)=>{
+    const {first,rows,maxStart,span,lost}=charts[index];
+    const left=match?-windowMs:first;
+    const div=document.createElement('div');div.className='chord';
+    const hdr=document.createElement('div');hdr.className='spread';
+    const label=document.createElement('h3');label.textContent='第 '+chord.bar+' 小节'+(chord.beat?'　+'+chord.beat:'');
+    const title=document.createElement('span');title.className='small';
+    title.textContent=(lost?'有音未响　':'')+(match?'提前触键最多 ':'击弦相隔 ')+fmt(span)+' ms';
+    hdr.append(label,title);div.append(hdr);
+    for(const {row:r,t,start,end} of rows){
+      const item=document.createElement('div');item.className='one';
+      const name=document.createElement('button');name.textContent=D.keys[r.key].label;
+      name.setAttribute('aria-pressed',String(selected?.row===r));
+      name.onclick=()=>tryNote(chord,r);
+      const bar=document.createElement('div');bar.className='bar';
+      if(t==null||Math.abs(r.t-t)>.05){
+        item.classList.add('changed');
+        if(written){
+          const tick=document.createElement('s');tick.style.left=(r.at-left)/windowMs*100+'%';bar.append(tick);
+        }
+      }
+      if(t!=null){
+        const mark=document.createElement('i');mark.style.width=t/windowMs*100+'%';
+        mark.style.left=(start-left)/windowMs*100+'%';bar.append(mark);
+      }
+      const stamp=document.createElement('div');stamp.className='small';stamp.style.textAlign='right';
+      stamp.textContent=t==null?'未击弦':(written?(end>=.05?'+':'')+fmt(Math.abs(end)<.05?0:end):
+                         match?'提前 '+fmt(maxStart-start):'用时 '+fmt(t))+' ms';
+      item.append(name,bar,stamp);div.append(item);
+    }
+    $('chords').append(div);
+  });
+}
+function switchExample(wantExcerpt){
+  excerpt=wantExcerpt;
+  mode=excerpt?'written':'fingers';
+  if(selected){selected=null;pinned=null;state=defaults(0)}
+  redraw();
+}
+$('openExercise').onclick=()=>switchExample(false);
+$('openExcerpt').onclick=()=>switchExample(true);
+$('back').onclick=()=>$('exercise').scrollIntoView({block:'center'});
+$('asPlayed').onclick=()=>{mode='written';showChords()};
+$('syncFingers').onclick=()=>{mode='fingers';showChords()};
+$('syncHammers').onclick=()=>{mode='hammers';showChords()};
+redraw();
+
+</script></body></html>

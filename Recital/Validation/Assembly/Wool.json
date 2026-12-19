@@ -1,0 +1,3498 @@
+{
+  "triangles": "Unreal LOD0 in C4 millimetres",
+  "inventory": "36bd09d251cc1d51183f699acb1fcd7100f96985b638d2cbf557012edbf52eaa",
+  "heads": 71,
+  "members": 192,
+  "positions": 384,
+  "minimum_release_mm": 0.0604841,
+  "maximum_release_mm": 0.1080338,
+  "recheck_delta_mm": 6.269999999999887e-05,
+  "states": [
+    {
+      "lift_mm": 0.0,
+      "member_pad_contacts": 384
+    },
+    {
+      "lift_mm": 0.145,
+      "member_pad_contacts": 0
+    },
+    {
+      "lift_mm": 0.32,
+      "member_pad_contacts": 0
+    },
+    {
+      "lift_mm": 1.5,
+      "member_pad_contacts": 0
+    },
+    {
+      "lift_mm": 3.5,
+      "member_pad_contacts": 0
+    },
+    {
+      "lift_mm": 6.5,
+      "member_pad_contacts": 0
+    },
+    {
+      "lift_mm": 8.0,
+      "member_pad_contacts": 0
+    }
+  ],
+  "measurements": [
+    {
+      "midi": 21,
+      "voice": 1,
+      "member": 0,
+      "position": "front felt",
+      "release_mm": 0.0668333,
+      "source_mm": 0.0668266,
+      "nominal_compression_mm": 0.061001
+    },
+    {
+      "midi": 21,
+      "voice": 1,
+      "member": 0,
+      "position": "rear felt",
+      "release_mm": 0.0668338,
+      "source_mm": 0.0668289,
+      "nominal_compression_mm": 0.0609972
+    },
+    {
+      "midi": 22,
+      "voice": 1,
+      "member": 1,
+      "position": "front felt",
+      "release_mm": 0.0677026,
+      "source_mm": 0.0676962,
+      "nominal_compression_mm": 0.060991
+    },
+    {
+      "midi": 22,
+      "voice": 1,
+      "member": 1,
+      "position": "rear felt",
+      "release_mm": 0.0677246,
+      "source_mm": 0.0677151,
+      "nominal_compression_mm": 0.0610065
+    },
+    {
+      "midi": 23,
+      "voice": 1,
+      "member": 2,
+      "position": "front felt",
+      "release_mm": 0.0686273,
+      "source_mm": 0.0686288,
+      "nominal_compression_mm": 0.0610089
+    },
+    {
+      "midi": 23,
+      "voice": 1,
+      "member": 2,
+      "position": "rear felt",
+      "release_mm": 0.0686206,
+      "source_mm": 0.0686203,
+      "nominal_compression_mm": 0.0610097
+    },
+    {
+      "midi": 24,
+      "voice": 1,
+      "member": 3,
+      "position": "front felt",
+      "release_mm": 0.069387,
+      "source_mm": 0.0694062,
+      "nominal_compression_mm": 0.0610043
+    },
+    {
+      "midi": 24,
+      "voice": 1,
+      "member": 3,
+      "position": "rear felt",
+      "release_mm": 0.069391,
+      "source_mm": 0.0694072,
+      "nominal_compression_mm": 0.0610044
+    },
+    {
+      "midi": 25,
+      "voice": 1,
+      "member": 4,
+      "position": "front felt",
+      "release_mm": 0.0701592,
+      "source_mm": 0.0701651,
+      "nominal_compression_mm": 0.0610004
+    },
+    {
+      "midi": 25,
+      "voice": 1,
+      "member": 4,
+      "position": "rear felt",
+      "release_mm": 0.0701655,
+      "source_mm": 0.0701738,
+      "nominal_compression_mm": 0.0610044
+    },
+    {
+      "midi": 26,
+      "voice": 1,
+      "member": 5,
+      "position": "front felt",
+      "release_mm": 0.0708368,
+      "source_mm": 0.070863,
+      "nominal_compression_mm": 0.0610052
+    },
+    {
+      "midi": 26,
+      "voice": 1,
+      "member": 5,
+      "position": "rear felt",
+      "release_mm": 0.0708375,
+      "source_mm": 0.0708736,
+      "nominal_compression_mm": 0.0610056
+    },
+    {
+      "midi": 27,
+      "voice": 1,
+      "member": 6,
+      "position": "front felt",
+      "release_mm": 0.0714982,
+      "source_mm": 0.0715352,
+      "nominal_compression_mm": 0.0609961
+    },
+    {
+      "midi": 27,
+      "voice": 1,
+      "member": 6,
+      "position": "rear felt",
+      "release_mm": 0.0714983,
+      "source_mm": 0.071535,
+      "nominal_compression_mm": 0.0610015
+    },
+    {
+      "midi": 28,
+      "voice": 1,
+      "member": 7,
+      "position": "front felt",
+      "release_mm": 0.0720528,
+      "source_mm": 0.0720728,
+      "nominal_compression_mm": 0.0610014
+    },
+    {
+      "midi": 28,
+      "voice": 1,
+      "member": 7,
+      "position": "rear felt",
+      "release_mm": 0.0720481,
+      "source_mm": 0.0720725,
+      "nominal_compression_mm": 0.0609977
+    },
+    {
+      "midi": 29,
+      "voice": 1,
+      "member": 8,
+      "position": "front felt",
+      "release_mm": 0.0984135,
+      "source_mm": 0.0983514,
+      "nominal_compression_mm": 0.0627966
+    },
+    {
+      "midi": 29,
+      "voice": 1,
+      "member": 8,
+      "position": "rear felt",
+      "release_mm": 0.0984084,
+      "source_mm": 0.0983457,
+      "nominal_compression_mm": 0.0628027
+    },
+    {
+      "midi": 29,
+      "voice": 2,
+      "member": 9,
+      "position": "front felt",
+      "release_mm": 0.0948315,
+      "source_mm": 0.0947995,
+      "nominal_compression_mm": 0.0598634
+    },
+    {
+      "midi": 29,
+      "voice": 2,
+      "member": 9,
+      "position": "rear felt",
+      "release_mm": 0.0948108,
+      "source_mm": 0.0947798,
+      "nominal_compression_mm": 0.0598612
+    },
+    {
+      "midi": 30,
+      "voice": 1,
+      "member": 10,
+      "position": "front felt",
+      "release_mm": 0.0984668,
+      "source_mm": 0.0984112,
+      "nominal_compression_mm": 0.0628546
+    },
+    {
+      "midi": 30,
+      "voice": 1,
+      "member": 10,
+      "position": "rear felt",
+      "release_mm": 0.0984869,
+      "source_mm": 0.0984338,
+      "nominal_compression_mm": 0.0628569
+    },
+    {
+      "midi": 30,
+      "voice": 2,
+      "member": 11,
+      "position": "front felt",
+      "release_mm": 0.0947814,
+      "source_mm": 0.0947698,
+      "nominal_compression_mm": 0.0598383
+    },
+    {
+      "midi": 30,
+      "voice": 2,
+      "member": 11,
+      "position": "rear felt",
+      "release_mm": 0.0947581,
+      "source_mm": 0.0947492,
+      "nominal_compression_mm": 0.059823
+    },
+    {
+      "midi": 31,
+      "voice": 1,
+      "member": 12,
+      "position": "front felt",
+      "release_mm": 0.098548,
+      "source_mm": 0.0985138,
+      "nominal_compression_mm": 0.0629173
+    },
+    {
+      "midi": 31,
+      "voice": 1,
+      "member": 12,
+      "position": "rear felt",
+      "release_mm": 0.0985375,
+      "source_mm": 0.0985074,
+      "nominal_compression_mm": 0.0629183
+    },
+    {
+      "midi": 31,
+      "voice": 2,
+      "member": 13,
+      "position": "front felt",
+      "release_mm": 0.0947065,
+      "source_mm": 0.0946914,
+      "nominal_compression_mm": 0.0597893
+    },
+    {
+      "midi": 31,
+      "voice": 2,
+      "member": 13,
+      "position": "rear felt",
+      "release_mm": 0.0946926,
+      "source_mm": 0.094683,
+      "nominal_compression_mm": 0.0597837
+    },
+    {
+      "midi": 32,
+      "voice": 1,
+      "member": 14,
+      "position": "front felt",
+      "release_mm": 0.0986064,
+      "source_mm": 0.0985715,
+      "nominal_compression_mm": 0.0629863
+    },
+    {
+      "midi": 32,
+      "voice": 1,
+      "member": 14,
+      "position": "rear felt",
+      "release_mm": 0.09861,
+      "source_mm": 0.0985775,
+      "nominal_compression_mm": 0.0629905
+    },
+    {
+      "midi": 32,
+      "voice": 2,
+      "member": 15,
+      "position": "front felt",
+      "release_mm": 0.0946441,
+      "source_mm": 0.0946143,
+      "nominal_compression_mm": 0.0597487
+    },
+    {
+      "midi": 32,
+      "voice": 2,
+      "member": 15,
+      "position": "rear felt",
+      "release_mm": 0.0946412,
+      "source_mm": 0.094612,
+      "nominal_compression_mm": 0.0597466
+    },
+    {
+      "midi": 33,
+      "voice": 1,
+      "member": 16,
+      "position": "front felt",
+      "release_mm": 0.0986956,
+      "source_mm": 0.0986588,
+      "nominal_compression_mm": 0.0630653
+    },
+    {
+      "midi": 33,
+      "voice": 1,
+      "member": 16,
+      "position": "rear felt",
+      "release_mm": 0.0986882,
+      "source_mm": 0.0986534,
+      "nominal_compression_mm": 0.0630644
+    },
+    {
+      "midi": 33,
+      "voice": 2,
+      "member": 17,
+      "position": "front felt",
+      "release_mm": 0.0945675,
+      "source_mm": 0.0945229,
+      "nominal_compression_mm": 0.0596981
+    },
+    {
+      "midi": 33,
+      "voice": 2,
+      "member": 17,
+      "position": "rear felt",
+      "release_mm": 0.0945618,
+      "source_mm": 0.0945164,
+      "nominal_compression_mm": 0.0596967
+    },
+    {
+      "midi": 34,
+      "voice": 1,
+      "member": 18,
+      "position": "front felt",
+      "release_mm": 0.1064289,
+      "source_mm": 0.1064422,
+      "nominal_compression_mm": 0.0643038
+    },
+    {
+      "midi": 34,
+      "voice": 1,
+      "member": 18,
+      "position": "rear felt",
+      "release_mm": 0.1064347,
+      "source_mm": 0.1064488,
+      "nominal_compression_mm": 0.0643031
+    },
+    {
+      "midi": 34,
+      "voice": 2,
+      "member": 19,
+      "position": "front felt",
+      "release_mm": 0.1031256,
+      "source_mm": 0.1031493,
+      "nominal_compression_mm": 0.0609982
+    },
+    {
+      "midi": 34,
+      "voice": 2,
+      "member": 19,
+      "position": "rear felt",
+      "release_mm": 0.1031324,
+      "source_mm": 0.1031552,
+      "nominal_compression_mm": 0.0609985
+    },
+    {
+      "midi": 34,
+      "voice": 3,
+      "member": 20,
+      "position": "front felt",
+      "release_mm": 0.0998253,
+      "source_mm": 0.0997677,
+      "nominal_compression_mm": 0.0591081
+    },
+    {
+      "midi": 34,
+      "voice": 3,
+      "member": 20,
+      "position": "rear felt",
+      "release_mm": 0.0998231,
+      "source_mm": 0.0997672,
+      "nominal_compression_mm": 0.0591069
+    },
+    {
+      "midi": 35,
+      "voice": 1,
+      "member": 21,
+      "position": "front felt",
+      "release_mm": 0.1066636,
+      "source_mm": 0.1066273,
+      "nominal_compression_mm": 0.0644617
+    },
+    {
+      "midi": 35,
+      "voice": 1,
+      "member": 21,
+      "position": "rear felt",
+      "release_mm": 0.106667,
+      "source_mm": 0.1066348,
+      "nominal_compression_mm": 0.0644552
+    },
+    {
+      "midi": 35,
+      "voice": 2,
+      "member": 22,
+      "position": "front felt",
+      "release_mm": 0.103235,
+      "source_mm": 0.1031825,
+      "nominal_compression_mm": 0.06101
+    },
+    {
+      "midi": 35,
+      "voice": 2,
+      "member": 22,
+      "position": "rear felt",
+      "release_mm": 0.1032246,
+      "source_mm": 0.1031738,
+      "nominal_compression_mm": 0.0610056
+    },
+    {
+      "midi": 35,
+      "voice": 3,
+      "member": 23,
+      "position": "front felt",
+      "release_mm": 0.0997608,
+      "source_mm": 0.0997998,
+      "nominal_compression_mm": 0.0590187
+    },
+    {
+      "midi": 35,
+      "voice": 3,
+      "member": 23,
+      "position": "rear felt",
+      "release_mm": 0.0997649,
+      "source_mm": 0.0997997,
+      "nominal_compression_mm": 0.0590202
+    },
+    {
+      "midi": 36,
+      "voice": 1,
+      "member": 24,
+      "position": "front felt",
+      "release_mm": 0.1068814,
+      "source_mm": 0.1068778,
+      "nominal_compression_mm": 0.0646324
+    },
+    {
+      "midi": 36,
+      "voice": 1,
+      "member": 24,
+      "position": "rear felt",
+      "release_mm": 0.1068912,
+      "source_mm": 0.1068901,
+      "nominal_compression_mm": 0.0646271
+    },
+    {
+      "midi": 36,
+      "voice": 2,
+      "member": 25,
+      "position": "front felt",
+      "release_mm": 0.10326,
+      "source_mm": 0.1032181,
+      "nominal_compression_mm": 0.0609976
+    },
+    {
+      "midi": 36,
+      "voice": 2,
+      "member": 25,
+      "position": "rear felt",
+      "release_mm": 0.1032698,
+      "source_mm": 0.1032283,
+      "nominal_compression_mm": 0.0610027
+    },
+    {
+      "midi": 36,
+      "voice": 3,
+      "member": 26,
+      "position": "front felt",
+      "release_mm": 0.0996442,
+      "source_mm": 0.0996504,
+      "nominal_compression_mm": 0.0589272
+    },
+    {
+      "midi": 36,
+      "voice": 3,
+      "member": 26,
+      "position": "rear felt",
+      "release_mm": 0.0996356,
+      "source_mm": 0.0996423,
+      "nominal_compression_mm": 0.0589208
+    },
+    {
+      "midi": 37,
+      "voice": 1,
+      "member": 27,
+      "position": "front felt",
+      "release_mm": 0.1071874,
+      "source_mm": 0.1071875,
+      "nominal_compression_mm": 0.0648375
+    },
+    {
+      "midi": 37,
+      "voice": 1,
+      "member": 27,
+      "position": "rear felt",
+      "release_mm": 0.1071634,
+      "source_mm": 0.1071607,
+      "nominal_compression_mm": 0.0648335
+    },
+    {
+      "midi": 37,
+      "voice": 2,
+      "member": 28,
+      "position": "front felt",
+      "release_mm": 0.1033482,
+      "source_mm": 0.1033334,
+      "nominal_compression_mm": 0.0609989
+    },
+    {
+      "midi": 37,
+      "voice": 2,
+      "member": 28,
+      "position": "rear felt",
+      "release_mm": 0.1033439,
+      "source_mm": 0.1033285,
+      "nominal_compression_mm": 0.0609982
+    },
+    {
+      "midi": 37,
+      "voice": 3,
+      "member": 29,
+      "position": "front felt",
+      "release_mm": 0.0995306,
+      "source_mm": 0.0994821,
+      "nominal_compression_mm": 0.0588071
+    },
+    {
+      "midi": 37,
+      "voice": 3,
+      "member": 29,
+      "position": "rear felt",
+      "release_mm": 0.0995239,
+      "source_mm": 0.0994754,
+      "nominal_compression_mm": 0.0588089
+    },
+    {
+      "midi": 38,
+      "voice": 1,
+      "member": 30,
+      "position": "front felt",
+      "release_mm": 0.1074415,
+      "source_mm": 0.1074658,
+      "nominal_compression_mm": 0.0650487
+    },
+    {
+      "midi": 38,
+      "voice": 1,
+      "member": 30,
+      "position": "rear felt",
+      "release_mm": 0.1074364,
+      "source_mm": 0.107455,
+      "nominal_compression_mm": 0.0650444
+    },
+    {
+      "midi": 38,
+      "voice": 2,
+      "member": 31,
+      "position": "front felt",
+      "release_mm": 0.1033892,
+      "source_mm": 0.1033465,
+      "nominal_compression_mm": 0.0609996
+    },
+    {
+      "midi": 38,
+      "voice": 2,
+      "member": 31,
+      "position": "rear felt",
+      "release_mm": 0.1034076,
+      "source_mm": 0.1033643,
+      "nominal_compression_mm": 0.0610087
+    },
+    {
+      "midi": 38,
+      "voice": 3,
+      "member": 32,
+      "position": "front felt",
+      "release_mm": 0.099351,
+      "source_mm": 0.099331,
+      "nominal_compression_mm": 0.0586835
+    },
+    {
+      "midi": 38,
+      "voice": 3,
+      "member": 32,
+      "position": "rear felt",
+      "release_mm": 0.0993447,
+      "source_mm": 0.0993236,
+      "nominal_compression_mm": 0.0586779
+    },
+    {
+      "midi": 39,
+      "voice": 1,
+      "member": 33,
+      "position": "front felt",
+      "release_mm": 0.1077232,
+      "source_mm": 0.1077296,
+      "nominal_compression_mm": 0.065295
+    },
+    {
+      "midi": 39,
+      "voice": 1,
+      "member": 33,
+      "position": "rear felt",
+      "release_mm": 0.1077311,
+      "source_mm": 0.1077402,
+      "nominal_compression_mm": 0.0652845
+    },
+    {
+      "midi": 39,
+      "voice": 2,
+      "member": 34,
+      "position": "front felt",
+      "release_mm": 0.1034391,
+      "source_mm": 0.1034045,
+      "nominal_compression_mm": 0.0609985
+    },
+    {
+      "midi": 39,
+      "voice": 2,
+      "member": 34,
+      "position": "rear felt",
+      "release_mm": 0.1034379,
+      "source_mm": 0.103419,
+      "nominal_compression_mm": 0.0609972
+    },
+    {
+      "midi": 39,
+      "voice": 3,
+      "member": 35,
+      "position": "front felt",
+      "release_mm": 0.0991518,
+      "source_mm": 0.099196,
+      "nominal_compression_mm": 0.0585427
+    },
+    {
+      "midi": 39,
+      "voice": 3,
+      "member": 35,
+      "position": "rear felt",
+      "release_mm": 0.0991461,
+      "source_mm": 0.0991837,
+      "nominal_compression_mm": 0.0585436
+    },
+    {
+      "midi": 40,
+      "voice": 1,
+      "member": 36,
+      "position": "front felt",
+      "release_mm": 0.1080338,
+      "source_mm": 0.1080029,
+      "nominal_compression_mm": 0.0655568
+    },
+    {
+      "midi": 40,
+      "voice": 1,
+      "member": 36,
+      "position": "rear felt",
+      "release_mm": 0.108032,
+      "source_mm": 0.1080098,
+      "nominal_compression_mm": 0.0655539
+    },
+    {
+      "midi": 40,
+      "voice": 2,
+      "member": 37,
+      "position": "front felt",
+      "release_mm": 0.1034887,
+      "source_mm": 0.1034828,
+      "nominal_compression_mm": 0.061008
+    },
+    {
+      "midi": 40,
+      "voice": 2,
+      "member": 37,
+      "position": "rear felt",
+      "release_mm": 0.1034904,
+      "source_mm": 0.1034762,
+      "nominal_compression_mm": 0.0610064
+    },
+    {
+      "midi": 40,
+      "voice": 3,
+      "member": 38,
+      "position": "front felt",
+      "release_mm": 0.0989467,
+      "source_mm": 0.0989584,
+      "nominal_compression_mm": 0.0583982
+    },
+    {
+      "midi": 40,
+      "voice": 3,
+      "member": 38,
+      "position": "rear felt",
+      "release_mm": 0.0989359,
+      "source_mm": 0.098956,
+      "nominal_compression_mm": 0.0583939
+    },
+    {
+      "midi": 41,
+      "voice": 1,
+      "member": 39,
+      "position": "front felt",
+      "release_mm": 0.0932363,
+      "source_mm": 0.0932358,
+      "nominal_compression_mm": 0.0626382
+    },
+    {
+      "midi": 41,
+      "voice": 1,
+      "member": 39,
+      "position": "rear felt",
+      "release_mm": 0.093252,
+      "source_mm": 0.093252,
+      "nominal_compression_mm": 0.0626391
+    },
+    {
+      "midi": 41,
+      "voice": 2,
+      "member": 40,
+      "position": "front felt",
+      "release_mm": 0.0923199,
+      "source_mm": 0.092322,
+      "nominal_compression_mm": 0.0610056
+    },
+    {
+      "midi": 41,
+      "voice": 2,
+      "member": 40,
+      "position": "rear felt",
+      "release_mm": 0.0923016,
+      "source_mm": 0.0923035,
+      "nominal_compression_mm": 0.0610091
+    },
+    {
+      "midi": 41,
+      "voice": 3,
+      "member": 41,
+      "position": "front felt",
+      "release_mm": 0.0908502,
+      "source_mm": 0.0908546,
+      "nominal_compression_mm": 0.0600197
+    },
+    {
+      "midi": 41,
+      "voice": 3,
+      "member": 41,
+      "position": "rear felt",
+      "release_mm": 0.0908288,
+      "source_mm": 0.0908331,
+      "nominal_compression_mm": 0.06002
+    },
+    {
+      "midi": 42,
+      "voice": 1,
+      "member": 42,
+      "position": "front felt",
+      "release_mm": 0.093337,
+      "source_mm": 0.0933396,
+      "nominal_compression_mm": 0.0626645
+    },
+    {
+      "midi": 42,
+      "voice": 1,
+      "member": 42,
+      "position": "rear felt",
+      "release_mm": 0.0933475,
+      "source_mm": 0.0933502,
+      "nominal_compression_mm": 0.0626675
+    },
+    {
+      "midi": 42,
+      "voice": 2,
+      "member": 43,
+      "position": "front felt",
+      "release_mm": 0.0922484,
+      "source_mm": 0.0922531,
+      "nominal_compression_mm": 0.061005
+    },
+    {
+      "midi": 42,
+      "voice": 2,
+      "member": 43,
+      "position": "rear felt",
+      "release_mm": 0.0922317,
+      "source_mm": 0.0922363,
+      "nominal_compression_mm": 0.0610013
+    },
+    {
+      "midi": 42,
+      "voice": 3,
+      "member": 44,
+      "position": "front felt",
+      "release_mm": 0.0907541,
+      "source_mm": 0.0907589,
+      "nominal_compression_mm": 0.0599995
+    },
+    {
+      "midi": 42,
+      "voice": 3,
+      "member": 44,
+      "position": "rear felt",
+      "release_mm": 0.0907304,
+      "source_mm": 0.0907354,
+      "nominal_compression_mm": 0.0599989
+    },
+    {
+      "midi": 43,
+      "voice": 1,
+      "member": 45,
+      "position": "front felt",
+      "release_mm": 0.0933303,
+      "source_mm": 0.0933285,
+      "nominal_compression_mm": 0.0626969
+    },
+    {
+      "midi": 43,
+      "voice": 1,
+      "member": 45,
+      "position": "rear felt",
+      "release_mm": 0.0933241,
+      "source_mm": 0.0933227,
+      "nominal_compression_mm": 0.0627012
+    },
+    {
+      "midi": 43,
+      "voice": 2,
+      "member": 46,
+      "position": "front felt",
+      "release_mm": 0.0921889,
+      "source_mm": 0.0921877,
+      "nominal_compression_mm": 0.0610015
+    },
+    {
+      "midi": 43,
+      "voice": 2,
+      "member": 46,
+      "position": "rear felt",
+      "release_mm": 0.0921813,
+      "source_mm": 0.09218,
+      "nominal_compression_mm": 0.061005
+    },
+    {
+      "midi": 43,
+      "voice": 3,
+      "member": 47,
+      "position": "front felt",
+      "release_mm": 0.0907287,
+      "source_mm": 0.0907298,
+      "nominal_compression_mm": 0.0599851
+    },
+    {
+      "midi": 43,
+      "voice": 3,
+      "member": 47,
+      "position": "rear felt",
+      "release_mm": 0.090688,
+      "source_mm": 0.0906892,
+      "nominal_compression_mm": 0.0599798
+    },
+    {
+      "midi": 44,
+      "voice": 1,
+      "member": 48,
+      "position": "front felt",
+      "release_mm": 0.0934835,
+      "source_mm": 0.0934889,
+      "nominal_compression_mm": 0.0627155
+    },
+    {
+      "midi": 44,
+      "voice": 1,
+      "member": 48,
+      "position": "rear felt",
+      "release_mm": 0.0934944,
+      "source_mm": 0.0934996,
+      "nominal_compression_mm": 0.0627214
+    },
+    {
+      "midi": 44,
+      "voice": 2,
+      "member": 49,
+      "position": "front felt",
+      "release_mm": 0.092127,
+      "source_mm": 0.0921328,
+      "nominal_compression_mm": 0.0610027
+    },
+    {
+      "midi": 44,
+      "voice": 2,
+      "member": 49,
+      "position": "rear felt",
+      "release_mm": 0.0921135,
+      "source_mm": 0.0921194,
+      "nominal_compression_mm": 0.0609982
+    },
+    {
+      "midi": 44,
+      "voice": 3,
+      "member": 50,
+      "position": "front felt",
+      "release_mm": 0.0906004,
+      "source_mm": 0.0906063,
+      "nominal_compression_mm": 0.0599722
+    },
+    {
+      "midi": 44,
+      "voice": 3,
+      "member": 50,
+      "position": "rear felt",
+      "release_mm": 0.0905778,
+      "source_mm": 0.0905838,
+      "nominal_compression_mm": 0.0599705
+    },
+    {
+      "midi": 45,
+      "voice": 1,
+      "member": 51,
+      "position": "front felt",
+      "release_mm": 0.0938906,
+      "source_mm": 0.0938906,
+      "nominal_compression_mm": 0.0627373
+    },
+    {
+      "midi": 45,
+      "voice": 1,
+      "member": 51,
+      "position": "rear felt",
+      "release_mm": 0.0938877,
+      "source_mm": 0.0938877,
+      "nominal_compression_mm": 0.0627375
+    },
+    {
+      "midi": 45,
+      "voice": 2,
+      "member": 52,
+      "position": "front felt",
+      "release_mm": 0.0925834,
+      "source_mm": 0.0925901,
+      "nominal_compression_mm": 0.0610061
+    },
+    {
+      "midi": 45,
+      "voice": 2,
+      "member": 52,
+      "position": "rear felt",
+      "release_mm": 0.0925545,
+      "source_mm": 0.0925609,
+      "nominal_compression_mm": 0.061001
+    },
+    {
+      "midi": 45,
+      "voice": 3,
+      "member": 53,
+      "position": "front felt",
+      "release_mm": 0.0909148,
+      "source_mm": 0.0909184,
+      "nominal_compression_mm": 0.0599544
+    },
+    {
+      "midi": 45,
+      "voice": 3,
+      "member": 53,
+      "position": "rear felt",
+      "release_mm": 0.0909211,
+      "source_mm": 0.0909242,
+      "nominal_compression_mm": 0.0599658
+    },
+    {
+      "midi": 46,
+      "voice": 1,
+      "member": 54,
+      "position": "front felt",
+      "release_mm": 0.0939762,
+      "source_mm": 0.0939795,
+      "nominal_compression_mm": 0.0627487
+    },
+    {
+      "midi": 46,
+      "voice": 1,
+      "member": 54,
+      "position": "rear felt",
+      "release_mm": 0.0939949,
+      "source_mm": 0.0939982,
+      "nominal_compression_mm": 0.06275
+    },
+    {
+      "midi": 46,
+      "voice": 2,
+      "member": 55,
+      "position": "front felt",
+      "release_mm": 0.0924725,
+      "source_mm": 0.092476,
+      "nominal_compression_mm": 0.0610015
+    },
+    {
+      "midi": 46,
+      "voice": 2,
+      "member": 55,
+      "position": "rear felt",
+      "release_mm": 0.0924533,
+      "source_mm": 0.0924566,
+      "nominal_compression_mm": 0.0610017
+    },
+    {
+      "midi": 46,
+      "voice": 3,
+      "member": 56,
+      "position": "front felt",
+      "release_mm": 0.0908251,
+      "source_mm": 0.0908284,
+      "nominal_compression_mm": 0.0599452
+    },
+    {
+      "midi": 46,
+      "voice": 3,
+      "member": 56,
+      "position": "rear felt",
+      "release_mm": 0.090831,
+      "source_mm": 0.0908344,
+      "nominal_compression_mm": 0.0599556
+    },
+    {
+      "midi": 47,
+      "voice": 1,
+      "member": 57,
+      "position": "front felt",
+      "release_mm": 0.0941194,
+      "source_mm": 0.0941253,
+      "nominal_compression_mm": 0.0627636
+    },
+    {
+      "midi": 47,
+      "voice": 1,
+      "member": 57,
+      "position": "rear felt",
+      "release_mm": 0.0941093,
+      "source_mm": 0.094115,
+      "nominal_compression_mm": 0.0627645
+    },
+    {
+      "midi": 47,
+      "voice": 2,
+      "member": 58,
+      "position": "front felt",
+      "release_mm": 0.0924087,
+      "source_mm": 0.0924101,
+      "nominal_compression_mm": 0.0610036
+    },
+    {
+      "midi": 47,
+      "voice": 2,
+      "member": 58,
+      "position": "rear felt",
+      "release_mm": 0.09239,
+      "source_mm": 0.0923912,
+      "nominal_compression_mm": 0.0609999
+    },
+    {
+      "midi": 47,
+      "voice": 3,
+      "member": 59,
+      "position": "front felt",
+      "release_mm": 0.0906918,
+      "source_mm": 0.0906986,
+      "nominal_compression_mm": 0.0599365
+    },
+    {
+      "midi": 47,
+      "voice": 3,
+      "member": 59,
+      "position": "rear felt",
+      "release_mm": 0.0906788,
+      "source_mm": 0.0906855,
+      "nominal_compression_mm": 0.0599386
+    },
+    {
+      "midi": 48,
+      "voice": 1,
+      "member": 60,
+      "position": "front felt",
+      "release_mm": 0.094295,
+      "source_mm": 0.0942995,
+      "nominal_compression_mm": 0.0627883
+    },
+    {
+      "midi": 48,
+      "voice": 1,
+      "member": 60,
+      "position": "rear felt",
+      "release_mm": 0.0942872,
+      "source_mm": 0.0942915,
+      "nominal_compression_mm": 0.0627911
+    },
+    {
+      "midi": 48,
+      "voice": 2,
+      "member": 61,
+      "position": "front felt",
+      "release_mm": 0.0923267,
+      "source_mm": 0.0923273,
+      "nominal_compression_mm": 0.0610003
+    },
+    {
+      "midi": 48,
+      "voice": 2,
+      "member": 61,
+      "position": "rear felt",
+      "release_mm": 0.0923183,
+      "source_mm": 0.0923191,
+      "nominal_compression_mm": 0.0610028
+    },
+    {
+      "midi": 48,
+      "voice": 3,
+      "member": 62,
+      "position": "front felt",
+      "release_mm": 0.090701,
+      "source_mm": 0.0907018,
+      "nominal_compression_mm": 0.0599279
+    },
+    {
+      "midi": 48,
+      "voice": 3,
+      "member": 62,
+      "position": "rear felt",
+      "release_mm": 0.0906856,
+      "source_mm": 0.0906865,
+      "nominal_compression_mm": 0.0599293
+    },
+    {
+      "midi": 49,
+      "voice": 1,
+      "member": 63,
+      "position": "front felt",
+      "release_mm": 0.0941567,
+      "source_mm": 0.0941579,
+      "nominal_compression_mm": 0.0627955
+    },
+    {
+      "midi": 49,
+      "voice": 1,
+      "member": 63,
+      "position": "rear felt",
+      "release_mm": 0.0941339,
+      "source_mm": 0.0941351,
+      "nominal_compression_mm": 0.0627967
+    },
+    {
+      "midi": 49,
+      "voice": 2,
+      "member": 64,
+      "position": "front felt",
+      "release_mm": 0.0922872,
+      "source_mm": 0.092289,
+      "nominal_compression_mm": 0.0609975
+    },
+    {
+      "midi": 49,
+      "voice": 2,
+      "member": 64,
+      "position": "rear felt",
+      "release_mm": 0.092291,
+      "source_mm": 0.092293,
+      "nominal_compression_mm": 0.0609995
+    },
+    {
+      "midi": 49,
+      "voice": 3,
+      "member": 65,
+      "position": "front felt",
+      "release_mm": 0.0906704,
+      "source_mm": 0.0906726,
+      "nominal_compression_mm": 0.0599227
+    },
+    {
+      "midi": 49,
+      "voice": 3,
+      "member": 65,
+      "position": "rear felt",
+      "release_mm": 0.0906638,
+      "source_mm": 0.0906662,
+      "nominal_compression_mm": 0.0599246
+    },
+    {
+      "midi": 50,
+      "voice": 1,
+      "member": 66,
+      "position": "front felt",
+      "release_mm": 0.0943119,
+      "source_mm": 0.0943162,
+      "nominal_compression_mm": 0.0627794
+    },
+    {
+      "midi": 50,
+      "voice": 1,
+      "member": 66,
+      "position": "rear felt",
+      "release_mm": 0.0942872,
+      "source_mm": 0.0942918,
+      "nominal_compression_mm": 0.0627897
+    },
+    {
+      "midi": 50,
+      "voice": 2,
+      "member": 67,
+      "position": "front felt",
+      "release_mm": 0.0922451,
+      "source_mm": 0.0922494,
+      "nominal_compression_mm": 0.0610052
+    },
+    {
+      "midi": 50,
+      "voice": 2,
+      "member": 67,
+      "position": "rear felt",
+      "release_mm": 0.0922401,
+      "source_mm": 0.0922442,
+      "nominal_compression_mm": 0.0610018
+    },
+    {
+      "midi": 50,
+      "voice": 3,
+      "member": 68,
+      "position": "front felt",
+      "release_mm": 0.090679,
+      "source_mm": 0.0906832,
+      "nominal_compression_mm": 0.0599302
+    },
+    {
+      "midi": 50,
+      "voice": 3,
+      "member": 68,
+      "position": "rear felt",
+      "release_mm": 0.0906599,
+      "source_mm": 0.0906642,
+      "nominal_compression_mm": 0.0599266
+    },
+    {
+      "midi": 51,
+      "voice": 1,
+      "member": 69,
+      "position": "front felt",
+      "release_mm": 0.0947284,
+      "source_mm": 0.0947318,
+      "nominal_compression_mm": 0.0627449
+    },
+    {
+      "midi": 51,
+      "voice": 1,
+      "member": 69,
+      "position": "rear felt",
+      "release_mm": 0.0947097,
+      "source_mm": 0.094713,
+      "nominal_compression_mm": 0.0627593
+    },
+    {
+      "midi": 51,
+      "voice": 2,
+      "member": 70,
+      "position": "front felt",
+      "release_mm": 0.0926855,
+      "source_mm": 0.0926889,
+      "nominal_compression_mm": 0.061003
+    },
+    {
+      "midi": 51,
+      "voice": 2,
+      "member": 70,
+      "position": "rear felt",
+      "release_mm": 0.0926796,
+      "source_mm": 0.0926827,
+      "nominal_compression_mm": 0.0610008
+    },
+    {
+      "midi": 51,
+      "voice": 3,
+      "member": 71,
+      "position": "front felt",
+      "release_mm": 0.0911229,
+      "source_mm": 0.091125,
+      "nominal_compression_mm": 0.0599457
+    },
+    {
+      "midi": 51,
+      "voice": 3,
+      "member": 71,
+      "position": "rear felt",
+      "release_mm": 0.0911097,
+      "source_mm": 0.0911118,
+      "nominal_compression_mm": 0.0599457
+    },
+    {
+      "midi": 52,
+      "voice": 1,
+      "member": 72,
+      "position": "front felt",
+      "release_mm": 0.0946344,
+      "source_mm": 0.0946359,
+      "nominal_compression_mm": 0.0627169
+    },
+    {
+      "midi": 52,
+      "voice": 1,
+      "member": 72,
+      "position": "rear felt",
+      "release_mm": 0.0946164,
+      "source_mm": 0.0946178,
+      "nominal_compression_mm": 0.062709
+    },
+    {
+      "midi": 52,
+      "voice": 2,
+      "member": 73,
+      "position": "front felt",
+      "release_mm": 0.0927001,
+      "source_mm": 0.0927036,
+      "nominal_compression_mm": 0.060999
+    },
+    {
+      "midi": 52,
+      "voice": 2,
+      "member": 73,
+      "position": "rear felt",
+      "release_mm": 0.0927065,
+      "source_mm": 0.09271,
+      "nominal_compression_mm": 0.0610036
+    },
+    {
+      "midi": 52,
+      "voice": 3,
+      "member": 74,
+      "position": "front felt",
+      "release_mm": 0.0910013,
+      "source_mm": 0.0910043,
+      "nominal_compression_mm": 0.059975
+    },
+    {
+      "midi": 52,
+      "voice": 3,
+      "member": 74,
+      "position": "rear felt",
+      "release_mm": 0.090994,
+      "source_mm": 0.0909972,
+      "nominal_compression_mm": 0.0599733
+    },
+    {
+      "midi": 53,
+      "voice": 1,
+      "member": 75,
+      "position": "front felt",
+      "release_mm": 0.094659,
+      "source_mm": 0.0946642,
+      "nominal_compression_mm": 0.0626872
+    },
+    {
+      "midi": 53,
+      "voice": 1,
+      "member": 75,
+      "position": "rear felt",
+      "release_mm": 0.0946428,
+      "source_mm": 0.0946479,
+      "nominal_compression_mm": 0.0626935
+    },
+    {
+      "midi": 53,
+      "voice": 2,
+      "member": 76,
+      "position": "front felt",
+      "release_mm": 0.0927501,
+      "source_mm": 0.0927521,
+      "nominal_compression_mm": 0.0610017
+    },
+    {
+      "midi": 53,
+      "voice": 2,
+      "member": 76,
+      "position": "rear felt",
+      "release_mm": 0.0927469,
+      "source_mm": 0.0927489,
+      "nominal_compression_mm": 0.0610009
+    },
+    {
+      "midi": 53,
+      "voice": 3,
+      "member": 77,
+      "position": "front felt",
+      "release_mm": 0.0909382,
+      "source_mm": 0.0909408,
+      "nominal_compression_mm": 0.059988
+    },
+    {
+      "midi": 53,
+      "voice": 3,
+      "member": 77,
+      "position": "rear felt",
+      "release_mm": 0.0909391,
+      "source_mm": 0.0909418,
+      "nominal_compression_mm": 0.0599875
+    },
+    {
+      "midi": 54,
+      "voice": 1,
+      "member": 78,
+      "position": "front felt",
+      "release_mm": 0.0947452,
+      "source_mm": 0.0947492,
+      "nominal_compression_mm": 0.0626795
+    },
+    {
+      "midi": 54,
+      "voice": 1,
+      "member": 78,
+      "position": "rear felt",
+      "release_mm": 0.0947165,
+      "source_mm": 0.0947205,
+      "nominal_compression_mm": 0.0626727
+    },
+    {
+      "midi": 54,
+      "voice": 2,
+      "member": 79,
+      "position": "front felt",
+      "release_mm": 0.0928293,
+      "source_mm": 0.0928318,
+      "nominal_compression_mm": 0.0610016
+    },
+    {
+      "midi": 54,
+      "voice": 2,
+      "member": 79,
+      "position": "rear felt",
+      "release_mm": 0.0928147,
+      "source_mm": 0.0928171,
+      "nominal_compression_mm": 0.0610016
+    },
+    {
+      "midi": 54,
+      "voice": 3,
+      "member": 80,
+      "position": "front felt",
+      "release_mm": 0.0909204,
+      "source_mm": 0.0909244,
+      "nominal_compression_mm": 0.0599906
+    },
+    {
+      "midi": 54,
+      "voice": 3,
+      "member": 80,
+      "position": "rear felt",
+      "release_mm": 0.0909204,
+      "source_mm": 0.0909246,
+      "nominal_compression_mm": 0.0599912
+    },
+    {
+      "midi": 55,
+      "voice": 1,
+      "member": 81,
+      "position": "front felt",
+      "release_mm": 0.0946437,
+      "source_mm": 0.0946457,
+      "nominal_compression_mm": 0.06246
+    },
+    {
+      "midi": 55,
+      "voice": 1,
+      "member": 81,
+      "position": "rear felt",
+      "release_mm": 0.0946126,
+      "source_mm": 0.0946144,
+      "nominal_compression_mm": 0.0624537
+    },
+    {
+      "midi": 55,
+      "voice": 2,
+      "member": 82,
+      "position": "front felt",
+      "release_mm": 0.0930184,
+      "source_mm": 0.0930204,
+      "nominal_compression_mm": 0.0610008
+    },
+    {
+      "midi": 55,
+      "voice": 2,
+      "member": 82,
+      "position": "rear felt",
+      "release_mm": 0.0929974,
+      "source_mm": 0.0929993,
+      "nominal_compression_mm": 0.0610006
+    },
+    {
+      "midi": 55,
+      "voice": 3,
+      "member": 83,
+      "position": "front felt",
+      "release_mm": 0.0910026,
+      "source_mm": 0.0910064,
+      "nominal_compression_mm": 0.0601281
+    },
+    {
+      "midi": 55,
+      "voice": 3,
+      "member": 83,
+      "position": "rear felt",
+      "release_mm": 0.0910183,
+      "source_mm": 0.0910221,
+      "nominal_compression_mm": 0.0601297
+    },
+    {
+      "midi": 56,
+      "voice": 1,
+      "member": 84,
+      "position": "front felt",
+      "release_mm": 0.094647,
+      "source_mm": 0.0946486,
+      "nominal_compression_mm": 0.0629491
+    },
+    {
+      "midi": 56,
+      "voice": 1,
+      "member": 84,
+      "position": "rear felt",
+      "release_mm": 0.094642,
+      "source_mm": 0.0946437,
+      "nominal_compression_mm": 0.0629423
+    },
+    {
+      "midi": 56,
+      "voice": 2,
+      "member": 85,
+      "position": "front felt",
+      "release_mm": 0.0927759,
+      "source_mm": 0.0927806,
+      "nominal_compression_mm": 0.061001
+    },
+    {
+      "midi": 56,
+      "voice": 2,
+      "member": 85,
+      "position": "rear felt",
+      "release_mm": 0.0927731,
+      "source_mm": 0.0927778,
+      "nominal_compression_mm": 0.0610016
+    },
+    {
+      "midi": 56,
+      "voice": 3,
+      "member": 86,
+      "position": "front felt",
+      "release_mm": 0.0910041,
+      "source_mm": 0.0910071,
+      "nominal_compression_mm": 0.0598356
+    },
+    {
+      "midi": 56,
+      "voice": 3,
+      "member": 86,
+      "position": "rear felt",
+      "release_mm": 0.0909783,
+      "source_mm": 0.090982,
+      "nominal_compression_mm": 0.0598362
+    },
+    {
+      "midi": 57,
+      "voice": 1,
+      "member": 87,
+      "position": "front felt",
+      "release_mm": 0.0947247,
+      "source_mm": 0.0947282,
+      "nominal_compression_mm": 0.0629423
+    },
+    {
+      "midi": 57,
+      "voice": 1,
+      "member": 87,
+      "position": "rear felt",
+      "release_mm": 0.0947219,
+      "source_mm": 0.0947255,
+      "nominal_compression_mm": 0.0629438
+    },
+    {
+      "midi": 57,
+      "voice": 2,
+      "member": 88,
+      "position": "front felt",
+      "release_mm": 0.0927533,
+      "source_mm": 0.0927575,
+      "nominal_compression_mm": 0.0609996
+    },
+    {
+      "midi": 57,
+      "voice": 2,
+      "member": 88,
+      "position": "rear felt",
+      "release_mm": 0.0927536,
+      "source_mm": 0.0927577,
+      "nominal_compression_mm": 0.0610007
+    },
+    {
+      "midi": 57,
+      "voice": 3,
+      "member": 89,
+      "position": "front felt",
+      "release_mm": 0.0909677,
+      "source_mm": 0.0909698,
+      "nominal_compression_mm": 0.0598346
+    },
+    {
+      "midi": 57,
+      "voice": 3,
+      "member": 89,
+      "position": "rear felt",
+      "release_mm": 0.090952,
+      "source_mm": 0.0909542,
+      "nominal_compression_mm": 0.0598345
+    },
+    {
+      "midi": 58,
+      "voice": 1,
+      "member": 90,
+      "position": "front felt",
+      "release_mm": 0.0950481,
+      "source_mm": 0.0950512,
+      "nominal_compression_mm": 0.0629063
+    },
+    {
+      "midi": 58,
+      "voice": 1,
+      "member": 90,
+      "position": "rear felt",
+      "release_mm": 0.0950425,
+      "source_mm": 0.0950456,
+      "nominal_compression_mm": 0.0629081
+    },
+    {
+      "midi": 58,
+      "voice": 2,
+      "member": 91,
+      "position": "front felt",
+      "release_mm": 0.0932119,
+      "source_mm": 0.0932153,
+      "nominal_compression_mm": 0.0610019
+    },
+    {
+      "midi": 58,
+      "voice": 2,
+      "member": 91,
+      "position": "rear felt",
+      "release_mm": 0.0931971,
+      "source_mm": 0.0932004,
+      "nominal_compression_mm": 0.0609987
+    },
+    {
+      "midi": 58,
+      "voice": 3,
+      "member": 92,
+      "position": "front felt",
+      "release_mm": 0.0914134,
+      "source_mm": 0.0914156,
+      "nominal_compression_mm": 0.0598587
+    },
+    {
+      "midi": 58,
+      "voice": 3,
+      "member": 92,
+      "position": "rear felt",
+      "release_mm": 0.0913908,
+      "source_mm": 0.0913928,
+      "nominal_compression_mm": 0.059856
+    },
+    {
+      "midi": 59,
+      "voice": 1,
+      "member": 93,
+      "position": "front felt",
+      "release_mm": 0.0950973,
+      "source_mm": 0.095102,
+      "nominal_compression_mm": 0.0628476
+    },
+    {
+      "midi": 59,
+      "voice": 1,
+      "member": 93,
+      "position": "rear felt",
+      "release_mm": 0.0950874,
+      "source_mm": 0.095092,
+      "nominal_compression_mm": 0.0628446
+    },
+    {
+      "midi": 59,
+      "voice": 2,
+      "member": 94,
+      "position": "front felt",
+      "release_mm": 0.09315,
+      "source_mm": 0.0931533,
+      "nominal_compression_mm": 0.0610011
+    },
+    {
+      "midi": 59,
+      "voice": 2,
+      "member": 94,
+      "position": "rear felt",
+      "release_mm": 0.0931391,
+      "source_mm": 0.0931424,
+      "nominal_compression_mm": 0.0609993
+    },
+    {
+      "midi": 59,
+      "voice": 3,
+      "member": 95,
+      "position": "front felt",
+      "release_mm": 0.0914843,
+      "source_mm": 0.0914875,
+      "nominal_compression_mm": 0.0598933
+    },
+    {
+      "midi": 59,
+      "voice": 3,
+      "member": 95,
+      "position": "rear felt",
+      "release_mm": 0.0914653,
+      "source_mm": 0.0914687,
+      "nominal_compression_mm": 0.0598964
+    },
+    {
+      "midi": 60,
+      "voice": 1,
+      "member": 96,
+      "position": "front felt",
+      "release_mm": 0.0949678,
+      "source_mm": 0.0949719,
+      "nominal_compression_mm": 0.0627468
+    },
+    {
+      "midi": 60,
+      "voice": 1,
+      "member": 96,
+      "position": "rear felt",
+      "release_mm": 0.0949606,
+      "source_mm": 0.0949648,
+      "nominal_compression_mm": 0.0627492
+    },
+    {
+      "midi": 60,
+      "voice": 2,
+      "member": 97,
+      "position": "front felt",
+      "release_mm": 0.0931573,
+      "source_mm": 0.0931598,
+      "nominal_compression_mm": 0.0609984
+    },
+    {
+      "midi": 60,
+      "voice": 2,
+      "member": 97,
+      "position": "rear felt",
+      "release_mm": 0.0931531,
+      "source_mm": 0.0931556,
+      "nominal_compression_mm": 0.061
+    },
+    {
+      "midi": 60,
+      "voice": 3,
+      "member": 98,
+      "position": "front felt",
+      "release_mm": 0.0914953,
+      "source_mm": 0.0914993,
+      "nominal_compression_mm": 0.0599553
+    },
+    {
+      "midi": 60,
+      "voice": 3,
+      "member": 98,
+      "position": "rear felt",
+      "release_mm": 0.0914853,
+      "source_mm": 0.0914894,
+      "nominal_compression_mm": 0.0599524
+    },
+    {
+      "midi": 61,
+      "voice": 1,
+      "member": 99,
+      "position": "front felt",
+      "release_mm": 0.0949509,
+      "source_mm": 0.0949551,
+      "nominal_compression_mm": 0.0626336
+    },
+    {
+      "midi": 61,
+      "voice": 1,
+      "member": 99,
+      "position": "rear felt",
+      "release_mm": 0.0949349,
+      "source_mm": 0.0949387,
+      "nominal_compression_mm": 0.0626361
+    },
+    {
+      "midi": 61,
+      "voice": 2,
+      "member": 100,
+      "position": "front felt",
+      "release_mm": 0.093116,
+      "source_mm": 0.0931188,
+      "nominal_compression_mm": 0.0610029
+    },
+    {
+      "midi": 61,
+      "voice": 2,
+      "member": 100,
+      "position": "rear felt",
+      "release_mm": 0.0931076,
+      "source_mm": 0.0931104,
+      "nominal_compression_mm": 0.0609987
+    },
+    {
+      "midi": 61,
+      "voice": 3,
+      "member": 101,
+      "position": "front felt",
+      "release_mm": 0.0915839,
+      "source_mm": 0.0915882,
+      "nominal_compression_mm": 0.0600198
+    },
+    {
+      "midi": 61,
+      "voice": 3,
+      "member": 101,
+      "position": "rear felt",
+      "release_mm": 0.0915724,
+      "source_mm": 0.0915766,
+      "nominal_compression_mm": 0.0600198
+    },
+    {
+      "midi": 62,
+      "voice": 1,
+      "member": 102,
+      "position": "front felt",
+      "release_mm": 0.0948381,
+      "source_mm": 0.0948413,
+      "nominal_compression_mm": 0.0625267
+    },
+    {
+      "midi": 62,
+      "voice": 1,
+      "member": 102,
+      "position": "rear felt",
+      "release_mm": 0.0948251,
+      "source_mm": 0.0948283,
+      "nominal_compression_mm": 0.0625305
+    },
+    {
+      "midi": 62,
+      "voice": 2,
+      "member": 103,
+      "position": "front felt",
+      "release_mm": 0.093135,
+      "source_mm": 0.0931382,
+      "nominal_compression_mm": 0.0610015
+    },
+    {
+      "midi": 62,
+      "voice": 2,
+      "member": 103,
+      "position": "rear felt",
+      "release_mm": 0.0931292,
+      "source_mm": 0.0931325,
+      "nominal_compression_mm": 0.0609999
+    },
+    {
+      "midi": 62,
+      "voice": 3,
+      "member": 104,
+      "position": "front felt",
+      "release_mm": 0.0916518,
+      "source_mm": 0.0916554,
+      "nominal_compression_mm": 0.0600823
+    },
+    {
+      "midi": 62,
+      "voice": 3,
+      "member": 104,
+      "position": "rear felt",
+      "release_mm": 0.0916431,
+      "source_mm": 0.0916468,
+      "nominal_compression_mm": 0.0600829
+    },
+    {
+      "midi": 63,
+      "voice": 1,
+      "member": 105,
+      "position": "front felt",
+      "release_mm": 0.094858,
+      "source_mm": 0.0948608,
+      "nominal_compression_mm": 0.0624034
+    },
+    {
+      "midi": 63,
+      "voice": 1,
+      "member": 105,
+      "position": "rear felt",
+      "release_mm": 0.0948148,
+      "source_mm": 0.0948176,
+      "nominal_compression_mm": 0.062401
+    },
+    {
+      "midi": 63,
+      "voice": 2,
+      "member": 106,
+      "position": "front felt",
+      "release_mm": 0.0932345,
+      "source_mm": 0.093238,
+      "nominal_compression_mm": 0.0609968
+    },
+    {
+      "midi": 63,
+      "voice": 2,
+      "member": 106,
+      "position": "rear felt",
+      "release_mm": 0.0932349,
+      "source_mm": 0.0932384,
+      "nominal_compression_mm": 0.0610041
+    },
+    {
+      "midi": 63,
+      "voice": 3,
+      "member": 107,
+      "position": "front felt",
+      "release_mm": 0.0917114,
+      "source_mm": 0.0917147,
+      "nominal_compression_mm": 0.0601571
+    },
+    {
+      "midi": 63,
+      "voice": 3,
+      "member": 107,
+      "position": "rear felt",
+      "release_mm": 0.0917048,
+      "source_mm": 0.0917081,
+      "nominal_compression_mm": 0.0601585
+    },
+    {
+      "midi": 64,
+      "voice": 1,
+      "member": 108,
+      "position": "front felt",
+      "release_mm": 0.0950614,
+      "source_mm": 0.0950648,
+      "nominal_compression_mm": 0.0622429
+    },
+    {
+      "midi": 64,
+      "voice": 1,
+      "member": 108,
+      "position": "rear felt",
+      "release_mm": 0.0950305,
+      "source_mm": 0.0950338,
+      "nominal_compression_mm": 0.0622516
+    },
+    {
+      "midi": 64,
+      "voice": 2,
+      "member": 109,
+      "position": "front felt",
+      "release_mm": 0.0936068,
+      "source_mm": 0.0936099,
+      "nominal_compression_mm": 0.0610048
+    },
+    {
+      "midi": 64,
+      "voice": 2,
+      "member": 109,
+      "position": "rear felt",
+      "release_mm": 0.0935939,
+      "source_mm": 0.0935971,
+      "nominal_compression_mm": 0.0610017
+    },
+    {
+      "midi": 64,
+      "voice": 3,
+      "member": 110,
+      "position": "front felt",
+      "release_mm": 0.0922656,
+      "source_mm": 0.092269,
+      "nominal_compression_mm": 0.0602479
+    },
+    {
+      "midi": 64,
+      "voice": 3,
+      "member": 110,
+      "position": "rear felt",
+      "release_mm": 0.0922584,
+      "source_mm": 0.0922618,
+      "nominal_compression_mm": 0.060245
+    },
+    {
+      "midi": 65,
+      "voice": 1,
+      "member": 111,
+      "position": "front felt",
+      "release_mm": 0.0950024,
+      "source_mm": 0.0950059,
+      "nominal_compression_mm": 0.0620825
+    },
+    {
+      "midi": 65,
+      "voice": 1,
+      "member": 111,
+      "position": "rear felt",
+      "release_mm": 0.0949689,
+      "source_mm": 0.0949721,
+      "nominal_compression_mm": 0.0620899
+    },
+    {
+      "midi": 65,
+      "voice": 2,
+      "member": 112,
+      "position": "front felt",
+      "release_mm": 0.0937382,
+      "source_mm": 0.0937415,
+      "nominal_compression_mm": 0.0610024
+    },
+    {
+      "midi": 65,
+      "voice": 2,
+      "member": 112,
+      "position": "rear felt",
+      "release_mm": 0.0937084,
+      "source_mm": 0.0937116,
+      "nominal_compression_mm": 0.0610032
+    },
+    {
+      "midi": 65,
+      "voice": 3,
+      "member": 113,
+      "position": "front felt",
+      "release_mm": 0.0923782,
+      "source_mm": 0.0923818,
+      "nominal_compression_mm": 0.0603514
+    },
+    {
+      "midi": 65,
+      "voice": 3,
+      "member": 113,
+      "position": "rear felt",
+      "release_mm": 0.0923774,
+      "source_mm": 0.0923806,
+      "nominal_compression_mm": 0.0603512
+    },
+    {
+      "midi": 66,
+      "voice": 1,
+      "member": 114,
+      "position": "front felt",
+      "release_mm": 0.0948367,
+      "source_mm": 0.0948399,
+      "nominal_compression_mm": 0.0619198
+    },
+    {
+      "midi": 66,
+      "voice": 1,
+      "member": 114,
+      "position": "rear felt",
+      "release_mm": 0.0947961,
+      "source_mm": 0.0947992,
+      "nominal_compression_mm": 0.0619274
+    },
+    {
+      "midi": 66,
+      "voice": 2,
+      "member": 115,
+      "position": "front felt",
+      "release_mm": 0.0936867,
+      "source_mm": 0.09369,
+      "nominal_compression_mm": 0.0609965
+    },
+    {
+      "midi": 66,
+      "voice": 2,
+      "member": 115,
+      "position": "rear felt",
+      "release_mm": 0.0936809,
+      "source_mm": 0.0936841,
+      "nominal_compression_mm": 0.0610031
+    },
+    {
+      "midi": 66,
+      "voice": 3,
+      "member": 116,
+      "position": "front felt",
+      "release_mm": 0.0925494,
+      "source_mm": 0.0925527,
+      "nominal_compression_mm": 0.0604501
+    },
+    {
+      "midi": 66,
+      "voice": 3,
+      "member": 116,
+      "position": "rear felt",
+      "release_mm": 0.0925466,
+      "source_mm": 0.0925501,
+      "nominal_compression_mm": 0.060446
+    },
+    {
+      "midi": 67,
+      "voice": 1,
+      "member": 117,
+      "position": "front felt",
+      "release_mm": 0.0946713,
+      "source_mm": 0.0946745,
+      "nominal_compression_mm": 0.0617353
+    },
+    {
+      "midi": 67,
+      "voice": 1,
+      "member": 117,
+      "position": "rear felt",
+      "release_mm": 0.0946338,
+      "source_mm": 0.0946375,
+      "nominal_compression_mm": 0.061734
+    },
+    {
+      "midi": 67,
+      "voice": 2,
+      "member": 118,
+      "position": "front felt",
+      "release_mm": 0.0938042,
+      "source_mm": 0.0938077,
+      "nominal_compression_mm": 0.0610018
+    },
+    {
+      "midi": 67,
+      "voice": 2,
+      "member": 118,
+      "position": "rear felt",
+      "release_mm": 0.0937664,
+      "source_mm": 0.0937699,
+      "nominal_compression_mm": 0.0610008
+    },
+    {
+      "midi": 67,
+      "voice": 3,
+      "member": 119,
+      "position": "front felt",
+      "release_mm": 0.0926774,
+      "source_mm": 0.0926807,
+      "nominal_compression_mm": 0.0605618
+    },
+    {
+      "midi": 67,
+      "voice": 3,
+      "member": 119,
+      "position": "rear felt",
+      "release_mm": 0.0926887,
+      "source_mm": 0.0926921,
+      "nominal_compression_mm": 0.0605668
+    },
+    {
+      "midi": 68,
+      "voice": 1,
+      "member": 120,
+      "position": "front felt",
+      "release_mm": 0.0944368,
+      "source_mm": 0.0944399,
+      "nominal_compression_mm": 0.0614976
+    },
+    {
+      "midi": 68,
+      "voice": 1,
+      "member": 120,
+      "position": "rear felt",
+      "release_mm": 0.0943792,
+      "source_mm": 0.0943822,
+      "nominal_compression_mm": 0.0614924
+    },
+    {
+      "midi": 68,
+      "voice": 2,
+      "member": 121,
+      "position": "front felt",
+      "release_mm": 0.0937587,
+      "source_mm": 0.0937617,
+      "nominal_compression_mm": 0.0609987
+    },
+    {
+      "midi": 68,
+      "voice": 2,
+      "member": 121,
+      "position": "rear felt",
+      "release_mm": 0.0937496,
+      "source_mm": 0.0937529,
+      "nominal_compression_mm": 0.0610027
+    },
+    {
+      "midi": 68,
+      "voice": 3,
+      "member": 122,
+      "position": "front felt",
+      "release_mm": 0.092882,
+      "source_mm": 0.0928855,
+      "nominal_compression_mm": 0.0607021
+    },
+    {
+      "midi": 68,
+      "voice": 3,
+      "member": 122,
+      "position": "rear felt",
+      "release_mm": 0.0928974,
+      "source_mm": 0.0929011,
+      "nominal_compression_mm": 0.0607001
+    },
+    {
+      "midi": 69,
+      "voice": 1,
+      "member": 123,
+      "position": "front felt",
+      "release_mm": 0.0941603,
+      "source_mm": 0.0941635,
+      "nominal_compression_mm": 0.061217
+    },
+    {
+      "midi": 69,
+      "voice": 1,
+      "member": 123,
+      "position": "rear felt",
+      "release_mm": 0.0940999,
+      "source_mm": 0.0941033,
+      "nominal_compression_mm": 0.0612232
+    },
+    {
+      "midi": 69,
+      "voice": 2,
+      "member": 124,
+      "position": "front felt",
+      "release_mm": 0.0937677,
+      "source_mm": 0.0937711,
+      "nominal_compression_mm": 0.0610021
+    },
+    {
+      "midi": 69,
+      "voice": 2,
+      "member": 124,
+      "position": "rear felt",
+      "release_mm": 0.0937426,
+      "source_mm": 0.093746,
+      "nominal_compression_mm": 0.0610061
+    },
+    {
+      "midi": 69,
+      "voice": 3,
+      "member": 125,
+      "position": "front felt",
+      "release_mm": 0.0931847,
+      "source_mm": 0.0931882,
+      "nominal_compression_mm": 0.0608698
+    },
+    {
+      "midi": 69,
+      "voice": 3,
+      "member": 125,
+      "position": "rear felt",
+      "release_mm": 0.0931992,
+      "source_mm": 0.0932025,
+      "nominal_compression_mm": 0.0608711
+    },
+    {
+      "midi": 70,
+      "voice": 1,
+      "member": 126,
+      "position": "front felt",
+      "release_mm": 0.0939065,
+      "source_mm": 0.0939101,
+      "nominal_compression_mm": 0.0609666
+    },
+    {
+      "midi": 70,
+      "voice": 1,
+      "member": 126,
+      "position": "rear felt",
+      "release_mm": 0.0938409,
+      "source_mm": 0.0938443,
+      "nominal_compression_mm": 0.060958
+    },
+    {
+      "midi": 70,
+      "voice": 2,
+      "member": 127,
+      "position": "front felt",
+      "release_mm": 0.0938402,
+      "source_mm": 0.0938435,
+      "nominal_compression_mm": 0.061
+    },
+    {
+      "midi": 70,
+      "voice": 2,
+      "member": 127,
+      "position": "rear felt",
+      "release_mm": 0.093801,
+      "source_mm": 0.0938043,
+      "nominal_compression_mm": 0.0610051
+    },
+    {
+      "midi": 70,
+      "voice": 3,
+      "member": 128,
+      "position": "front felt",
+      "release_mm": 0.0934196,
+      "source_mm": 0.0934228,
+      "nominal_compression_mm": 0.0610686
+    },
+    {
+      "midi": 70,
+      "voice": 3,
+      "member": 128,
+      "position": "rear felt",
+      "release_mm": 0.0934338,
+      "source_mm": 0.0934372,
+      "nominal_compression_mm": 0.0610706
+    },
+    {
+      "midi": 71,
+      "voice": 1,
+      "member": 129,
+      "position": "front felt",
+      "release_mm": 0.0937486,
+      "source_mm": 0.0937518,
+      "nominal_compression_mm": 0.0608032
+    },
+    {
+      "midi": 71,
+      "voice": 1,
+      "member": 129,
+      "position": "rear felt",
+      "release_mm": 0.0936698,
+      "source_mm": 0.0936731,
+      "nominal_compression_mm": 0.0608006
+    },
+    {
+      "midi": 71,
+      "voice": 2,
+      "member": 130,
+      "position": "front felt",
+      "release_mm": 0.0938772,
+      "source_mm": 0.0938806,
+      "nominal_compression_mm": 0.0610042
+    },
+    {
+      "midi": 71,
+      "voice": 2,
+      "member": 130,
+      "position": "rear felt",
+      "release_mm": 0.0938402,
+      "source_mm": 0.0938438,
+      "nominal_compression_mm": 0.0610037
+    },
+    {
+      "midi": 71,
+      "voice": 3,
+      "member": 131,
+      "position": "front felt",
+      "release_mm": 0.0936381,
+      "source_mm": 0.0936416,
+      "nominal_compression_mm": 0.0613287
+    },
+    {
+      "midi": 71,
+      "voice": 3,
+      "member": 131,
+      "position": "rear felt",
+      "release_mm": 0.0936709,
+      "source_mm": 0.093674,
+      "nominal_compression_mm": 0.0613248
+    },
+    {
+      "midi": 72,
+      "voice": 1,
+      "member": 132,
+      "position": "front felt",
+      "release_mm": 0.0934211,
+      "source_mm": 0.0934244,
+      "nominal_compression_mm": 0.0604821
+    },
+    {
+      "midi": 72,
+      "voice": 1,
+      "member": 132,
+      "position": "rear felt",
+      "release_mm": 0.0933645,
+      "source_mm": 0.0933681,
+      "nominal_compression_mm": 0.060488
+    },
+    {
+      "midi": 72,
+      "voice": 2,
+      "member": 133,
+      "position": "front felt",
+      "release_mm": 0.0940938,
+      "source_mm": 0.0940973,
+      "nominal_compression_mm": 0.0610033
+    },
+    {
+      "midi": 72,
+      "voice": 2,
+      "member": 133,
+      "position": "rear felt",
+      "release_mm": 0.094043,
+      "source_mm": 0.0940463,
+      "nominal_compression_mm": 0.0609972
+    },
+    {
+      "midi": 72,
+      "voice": 3,
+      "member": 134,
+      "position": "front felt",
+      "release_mm": 0.0943467,
+      "source_mm": 0.09435,
+      "nominal_compression_mm": 0.0618563
+    },
+    {
+      "midi": 72,
+      "voice": 3,
+      "member": 134,
+      "position": "rear felt",
+      "release_mm": 0.0943805,
+      "source_mm": 0.0943836,
+      "nominal_compression_mm": 0.0618539
+    },
+    {
+      "midi": 73,
+      "voice": 1,
+      "member": 135,
+      "position": "front felt",
+      "release_mm": 0.0931275,
+      "source_mm": 0.0931306,
+      "nominal_compression_mm": 0.0602467
+    },
+    {
+      "midi": 73,
+      "voice": 1,
+      "member": 135,
+      "position": "rear felt",
+      "release_mm": 0.0930447,
+      "source_mm": 0.0930477,
+      "nominal_compression_mm": 0.0602447
+    },
+    {
+      "midi": 73,
+      "voice": 2,
+      "member": 136,
+      "position": "front felt",
+      "release_mm": 0.094217,
+      "source_mm": 0.0942204,
+      "nominal_compression_mm": 0.0610019
+    },
+    {
+      "midi": 73,
+      "voice": 2,
+      "member": 136,
+      "position": "rear felt",
+      "release_mm": 0.0941577,
+      "source_mm": 0.0941611,
+      "nominal_compression_mm": 0.0609998
+    },
+    {
+      "midi": 73,
+      "voice": 3,
+      "member": 137,
+      "position": "front felt",
+      "release_mm": 0.0947291,
+      "source_mm": 0.0947324,
+      "nominal_compression_mm": 0.0622623
+    },
+    {
+      "midi": 73,
+      "voice": 3,
+      "member": 137,
+      "position": "rear felt",
+      "release_mm": 0.0947774,
+      "source_mm": 0.0947806,
+      "nominal_compression_mm": 0.0622567
+    },
+    {
+      "midi": 74,
+      "voice": 1,
+      "member": 138,
+      "position": "front felt",
+      "release_mm": 0.0605324,
+      "source_mm": 0.0605344,
+      "nominal_compression_mm": 0.0605387
+    },
+    {
+      "midi": 74,
+      "voice": 1,
+      "member": 138,
+      "position": "rear felt",
+      "release_mm": 0.0605432,
+      "source_mm": 0.0605452,
+      "nominal_compression_mm": 0.0605328
+    },
+    {
+      "midi": 74,
+      "voice": 2,
+      "member": 139,
+      "position": "front felt",
+      "release_mm": 0.0609998,
+      "source_mm": 0.0610018,
+      "nominal_compression_mm": 0.0610038
+    },
+    {
+      "midi": 74,
+      "voice": 2,
+      "member": 139,
+      "position": "rear felt",
+      "release_mm": 0.0610102,
+      "source_mm": 0.0610121,
+      "nominal_compression_mm": 0.0609979
+    },
+    {
+      "midi": 74,
+      "voice": 3,
+      "member": 140,
+      "position": "front felt",
+      "release_mm": 0.0614656,
+      "source_mm": 0.0614676,
+      "nominal_compression_mm": 0.0614689
+    },
+    {
+      "midi": 74,
+      "voice": 3,
+      "member": 140,
+      "position": "rear felt",
+      "release_mm": 0.0614759,
+      "source_mm": 0.0614778,
+      "nominal_compression_mm": 0.061463
+    },
+    {
+      "midi": 75,
+      "voice": 1,
+      "member": 141,
+      "position": "front felt",
+      "release_mm": 0.0605314,
+      "source_mm": 0.0605333,
+      "nominal_compression_mm": 0.06053
+    },
+    {
+      "midi": 75,
+      "voice": 1,
+      "member": 141,
+      "position": "rear felt",
+      "release_mm": 0.0605292,
+      "source_mm": 0.0605311,
+      "nominal_compression_mm": 0.0605337
+    },
+    {
+      "midi": 75,
+      "voice": 2,
+      "member": 142,
+      "position": "front felt",
+      "release_mm": 0.0609748,
+      "source_mm": 0.0609766,
+      "nominal_compression_mm": 0.061
+    },
+    {
+      "midi": 75,
+      "voice": 2,
+      "member": 142,
+      "position": "rear felt",
+      "release_mm": 0.0609789,
+      "source_mm": 0.0609808,
+      "nominal_compression_mm": 0.0610037
+    },
+    {
+      "midi": 75,
+      "voice": 3,
+      "member": 143,
+      "position": "front felt",
+      "release_mm": 0.0614842,
+      "source_mm": 0.0614861,
+      "nominal_compression_mm": 0.06147
+    },
+    {
+      "midi": 75,
+      "voice": 3,
+      "member": 143,
+      "position": "rear felt",
+      "release_mm": 0.0614791,
+      "source_mm": 0.061481,
+      "nominal_compression_mm": 0.0614743
+    },
+    {
+      "midi": 76,
+      "voice": 1,
+      "member": 144,
+      "position": "front felt",
+      "release_mm": 0.0605469,
+      "source_mm": 0.0605489,
+      "nominal_compression_mm": 0.0605199
+    },
+    {
+      "midi": 76,
+      "voice": 1,
+      "member": 144,
+      "position": "rear felt",
+      "release_mm": 0.0605438,
+      "source_mm": 0.0605458,
+      "nominal_compression_mm": 0.060525
+    },
+    {
+      "midi": 76,
+      "voice": 2,
+      "member": 145,
+      "position": "front felt",
+      "release_mm": 0.0609732,
+      "source_mm": 0.0609752,
+      "nominal_compression_mm": 0.0609965
+    },
+    {
+      "midi": 76,
+      "voice": 2,
+      "member": 145,
+      "position": "rear felt",
+      "release_mm": 0.060982,
+      "source_mm": 0.060984,
+      "nominal_compression_mm": 0.0610011
+    },
+    {
+      "midi": 76,
+      "voice": 3,
+      "member": 146,
+      "position": "front felt",
+      "release_mm": 0.0614654,
+      "source_mm": 0.0614675,
+      "nominal_compression_mm": 0.0614731
+    },
+    {
+      "midi": 76,
+      "voice": 3,
+      "member": 146,
+      "position": "rear felt",
+      "release_mm": 0.0614699,
+      "source_mm": 0.0614719,
+      "nominal_compression_mm": 0.0614771
+    },
+    {
+      "midi": 77,
+      "voice": 1,
+      "member": 147,
+      "position": "front felt",
+      "release_mm": 0.060499,
+      "source_mm": 0.0605011,
+      "nominal_compression_mm": 0.0605162
+    },
+    {
+      "midi": 77,
+      "voice": 1,
+      "member": 147,
+      "position": "rear felt",
+      "release_mm": 0.0605011,
+      "source_mm": 0.0605032,
+      "nominal_compression_mm": 0.060514
+    },
+    {
+      "midi": 77,
+      "voice": 2,
+      "member": 148,
+      "position": "front felt",
+      "release_mm": 0.0609815,
+      "source_mm": 0.0609836,
+      "nominal_compression_mm": 0.0609997
+    },
+    {
+      "midi": 77,
+      "voice": 2,
+      "member": 148,
+      "position": "rear felt",
+      "release_mm": 0.0609839,
+      "source_mm": 0.0609859,
+      "nominal_compression_mm": 0.0609975
+    },
+    {
+      "midi": 77,
+      "voice": 3,
+      "member": 149,
+      "position": "front felt",
+      "release_mm": 0.0614633,
+      "source_mm": 0.0614654,
+      "nominal_compression_mm": 0.0614832
+    },
+    {
+      "midi": 77,
+      "voice": 3,
+      "member": 149,
+      "position": "rear felt",
+      "release_mm": 0.061466,
+      "source_mm": 0.061468,
+      "nominal_compression_mm": 0.0614804
+    },
+    {
+      "midi": 78,
+      "voice": 1,
+      "member": 150,
+      "position": "front felt",
+      "release_mm": 0.0605028,
+      "source_mm": 0.0605048,
+      "nominal_compression_mm": 0.0605097
+    },
+    {
+      "midi": 78,
+      "voice": 1,
+      "member": 150,
+      "position": "rear felt",
+      "release_mm": 0.0605083,
+      "source_mm": 0.0605103,
+      "nominal_compression_mm": 0.0605078
+    },
+    {
+      "midi": 78,
+      "voice": 2,
+      "member": 151,
+      "position": "front felt",
+      "release_mm": 0.0609799,
+      "source_mm": 0.0609819,
+      "nominal_compression_mm": 0.061
+    },
+    {
+      "midi": 78,
+      "voice": 2,
+      "member": 151,
+      "position": "rear felt",
+      "release_mm": 0.0609879,
+      "source_mm": 0.0609899,
+      "nominal_compression_mm": 0.0609981
+    },
+    {
+      "midi": 78,
+      "voice": 3,
+      "member": 152,
+      "position": "front felt",
+      "release_mm": 0.0615158,
+      "source_mm": 0.0615178,
+      "nominal_compression_mm": 0.0614904
+    },
+    {
+      "midi": 78,
+      "voice": 3,
+      "member": 152,
+      "position": "rear felt",
+      "release_mm": 0.0615154,
+      "source_mm": 0.0615175,
+      "nominal_compression_mm": 0.0614885
+    },
+    {
+      "midi": 79,
+      "voice": 1,
+      "member": 153,
+      "position": "front felt",
+      "release_mm": 0.0604841,
+      "source_mm": 0.0604859,
+      "nominal_compression_mm": 0.0605023
+    },
+    {
+      "midi": 79,
+      "voice": 1,
+      "member": 153,
+      "position": "rear felt",
+      "release_mm": 0.0604926,
+      "source_mm": 0.0604947,
+      "nominal_compression_mm": 0.0605063
+    },
+    {
+      "midi": 79,
+      "voice": 2,
+      "member": 154,
+      "position": "front felt",
+      "release_mm": 0.0610155,
+      "source_mm": 0.0610174,
+      "nominal_compression_mm": 0.060999
+    },
+    {
+      "midi": 79,
+      "voice": 2,
+      "member": 154,
+      "position": "rear felt",
+      "release_mm": 0.0610175,
+      "source_mm": 0.0610196,
+      "nominal_compression_mm": 0.061003
+    },
+    {
+      "midi": 79,
+      "voice": 3,
+      "member": 155,
+      "position": "front felt",
+      "release_mm": 0.0614838,
+      "source_mm": 0.0614857,
+      "nominal_compression_mm": 0.0614957
+    },
+    {
+      "midi": 79,
+      "voice": 3,
+      "member": 155,
+      "position": "rear felt",
+      "release_mm": 0.0614913,
+      "source_mm": 0.0614934,
+      "nominal_compression_mm": 0.0614997
+    },
+    {
+      "midi": 80,
+      "voice": 1,
+      "member": 156,
+      "position": "front felt",
+      "release_mm": 0.0605659,
+      "source_mm": 0.0605678,
+      "nominal_compression_mm": 0.0605648
+    },
+    {
+      "midi": 80,
+      "voice": 1,
+      "member": 156,
+      "position": "rear felt",
+      "release_mm": 0.0605597,
+      "source_mm": 0.0605615,
+      "nominal_compression_mm": 0.0605524
+    },
+    {
+      "midi": 80,
+      "voice": 2,
+      "member": 157,
+      "position": "front felt",
+      "release_mm": 0.0610331,
+      "source_mm": 0.061035,
+      "nominal_compression_mm": 0.0610062
+    },
+    {
+      "midi": 80,
+      "voice": 2,
+      "member": 157,
+      "position": "rear felt",
+      "release_mm": 0.0610217,
+      "source_mm": 0.0610236,
+      "nominal_compression_mm": 0.0609938
+    },
+    {
+      "midi": 80,
+      "voice": 3,
+      "member": 158,
+      "position": "front felt",
+      "release_mm": 0.0614444,
+      "source_mm": 0.0614463,
+      "nominal_compression_mm": 0.0614476
+    },
+    {
+      "midi": 80,
+      "voice": 3,
+      "member": 158,
+      "position": "rear felt",
+      "release_mm": 0.0614392,
+      "source_mm": 0.0614411,
+      "nominal_compression_mm": 0.0614359
+    },
+    {
+      "midi": 81,
+      "voice": 1,
+      "member": 159,
+      "position": "front felt",
+      "release_mm": 0.0605777,
+      "source_mm": 0.0605799,
+      "nominal_compression_mm": 0.0605551
+    },
+    {
+      "midi": 81,
+      "voice": 1,
+      "member": 159,
+      "position": "rear felt",
+      "release_mm": 0.0605803,
+      "source_mm": 0.0605822,
+      "nominal_compression_mm": 0.0605637
+    },
+    {
+      "midi": 81,
+      "voice": 2,
+      "member": 160,
+      "position": "front felt",
+      "release_mm": 0.0609752,
+      "source_mm": 0.0609772,
+      "nominal_compression_mm": 0.0609976
+    },
+    {
+      "midi": 81,
+      "voice": 2,
+      "member": 160,
+      "position": "rear felt",
+      "release_mm": 0.0609883,
+      "source_mm": 0.0609903,
+      "nominal_compression_mm": 0.0610062
+    },
+    {
+      "midi": 81,
+      "voice": 3,
+      "member": 161,
+      "position": "front felt",
+      "release_mm": 0.0614357,
+      "source_mm": 0.0614379,
+      "nominal_compression_mm": 0.0614402
+    },
+    {
+      "midi": 81,
+      "voice": 3,
+      "member": 161,
+      "position": "rear felt",
+      "release_mm": 0.0614439,
+      "source_mm": 0.0614459,
+      "nominal_compression_mm": 0.0614482
+    },
+    {
+      "midi": 82,
+      "voice": 1,
+      "member": 162,
+      "position": "front felt",
+      "release_mm": 0.0605521,
+      "source_mm": 0.0605542,
+      "nominal_compression_mm": 0.0605575
+    },
+    {
+      "midi": 82,
+      "voice": 1,
+      "member": 162,
+      "position": "rear felt",
+      "release_mm": 0.0605609,
+      "source_mm": 0.0605628,
+      "nominal_compression_mm": 0.06056
+    },
+    {
+      "midi": 82,
+      "voice": 2,
+      "member": 163,
+      "position": "front felt",
+      "release_mm": 0.0610046,
+      "source_mm": 0.0610067,
+      "nominal_compression_mm": 0.0610001
+    },
+    {
+      "midi": 82,
+      "voice": 2,
+      "member": 163,
+      "position": "rear felt",
+      "release_mm": 0.0610116,
+      "source_mm": 0.0610134,
+      "nominal_compression_mm": 0.0610026
+    },
+    {
+      "midi": 82,
+      "voice": 3,
+      "member": 164,
+      "position": "front felt",
+      "release_mm": 0.0614552,
+      "source_mm": 0.0614572,
+      "nominal_compression_mm": 0.0614427
+    },
+    {
+      "midi": 82,
+      "voice": 3,
+      "member": 164,
+      "position": "rear felt",
+      "release_mm": 0.0614606,
+      "source_mm": 0.0614625,
+      "nominal_compression_mm": 0.0614453
+    },
+    {
+      "midi": 83,
+      "voice": 1,
+      "member": 165,
+      "position": "front felt",
+      "release_mm": 0.0605831,
+      "source_mm": 0.0605852,
+      "nominal_compression_mm": 0.0605595
+    },
+    {
+      "midi": 83,
+      "voice": 1,
+      "member": 165,
+      "position": "rear felt",
+      "release_mm": 0.0605862,
+      "source_mm": 0.0605882,
+      "nominal_compression_mm": 0.0605551
+    },
+    {
+      "midi": 83,
+      "voice": 2,
+      "member": 166,
+      "position": "front felt",
+      "release_mm": 0.0610248,
+      "source_mm": 0.0610269,
+      "nominal_compression_mm": 0.0610009
+    },
+    {
+      "midi": 83,
+      "voice": 2,
+      "member": 166,
+      "position": "rear felt",
+      "release_mm": 0.0610273,
+      "source_mm": 0.0610292,
+      "nominal_compression_mm": 0.060996
+    },
+    {
+      "midi": 83,
+      "voice": 3,
+      "member": 167,
+      "position": "front felt",
+      "release_mm": 0.0614647,
+      "source_mm": 0.0614668,
+      "nominal_compression_mm": 0.0614424
+    },
+    {
+      "midi": 83,
+      "voice": 3,
+      "member": 167,
+      "position": "rear felt",
+      "release_mm": 0.061467,
+      "source_mm": 0.061469,
+      "nominal_compression_mm": 0.0614375
+    },
+    {
+      "midi": 84,
+      "voice": 1,
+      "member": 168,
+      "position": "front felt",
+      "release_mm": 0.0605569,
+      "source_mm": 0.0605589,
+      "nominal_compression_mm": 0.0605589
+    },
+    {
+      "midi": 84,
+      "voice": 1,
+      "member": 168,
+      "position": "rear felt",
+      "release_mm": 0.0605723,
+      "source_mm": 0.0605743,
+      "nominal_compression_mm": 0.0605609
+    },
+    {
+      "midi": 84,
+      "voice": 2,
+      "member": 169,
+      "position": "front felt",
+      "release_mm": 0.0609934,
+      "source_mm": 0.0609953,
+      "nominal_compression_mm": 0.0609985
+    },
+    {
+      "midi": 84,
+      "voice": 2,
+      "member": 169,
+      "position": "rear felt",
+      "release_mm": 0.0610096,
+      "source_mm": 0.0610116,
+      "nominal_compression_mm": 0.0610005
+    },
+    {
+      "midi": 84,
+      "voice": 3,
+      "member": 170,
+      "position": "front felt",
+      "release_mm": 0.0614297,
+      "source_mm": 0.0614317,
+      "nominal_compression_mm": 0.0614381
+    },
+    {
+      "midi": 84,
+      "voice": 3,
+      "member": 170,
+      "position": "rear felt",
+      "release_mm": 0.0614468,
+      "source_mm": 0.0614489,
+      "nominal_compression_mm": 0.0614394
+    },
+    {
+      "midi": 85,
+      "voice": 1,
+      "member": 171,
+      "position": "front felt",
+      "release_mm": 0.0605591,
+      "source_mm": 0.0605609,
+      "nominal_compression_mm": 0.060561
+    },
+    {
+      "midi": 85,
+      "voice": 1,
+      "member": 171,
+      "position": "rear felt",
+      "release_mm": 0.060564,
+      "source_mm": 0.060566,
+      "nominal_compression_mm": 0.0605623
+    },
+    {
+      "midi": 85,
+      "voice": 2,
+      "member": 172,
+      "position": "front felt",
+      "release_mm": 0.0609939,
+      "source_mm": 0.0609957,
+      "nominal_compression_mm": 0.0609974
+    },
+    {
+      "midi": 85,
+      "voice": 2,
+      "member": 172,
+      "position": "rear felt",
+      "release_mm": 0.0610001,
+      "source_mm": 0.0610021,
+      "nominal_compression_mm": 0.0609995
+    },
+    {
+      "midi": 85,
+      "voice": 3,
+      "member": 173,
+      "position": "front felt",
+      "release_mm": 0.0614249,
+      "source_mm": 0.0614267,
+      "nominal_compression_mm": 0.0614337
+    },
+    {
+      "midi": 85,
+      "voice": 3,
+      "member": 173,
+      "position": "rear felt",
+      "release_mm": 0.0614334,
+      "source_mm": 0.0614354,
+      "nominal_compression_mm": 0.0614359
+    },
+    {
+      "midi": 86,
+      "voice": 1,
+      "member": 174,
+      "position": "front felt",
+      "release_mm": 0.0606649,
+      "source_mm": 0.0606668,
+      "nominal_compression_mm": 0.0606339
+    },
+    {
+      "midi": 86,
+      "voice": 1,
+      "member": 174,
+      "position": "rear felt",
+      "release_mm": 0.0606682,
+      "source_mm": 0.0606702,
+      "nominal_compression_mm": 0.0606328
+    },
+    {
+      "midi": 86,
+      "voice": 2,
+      "member": 175,
+      "position": "front felt",
+      "release_mm": 0.0610053,
+      "source_mm": 0.0610072,
+      "nominal_compression_mm": 0.0610015
+    },
+    {
+      "midi": 86,
+      "voice": 2,
+      "member": 175,
+      "position": "rear felt",
+      "release_mm": 0.0610161,
+      "source_mm": 0.0610181,
+      "nominal_compression_mm": 0.0610005
+    },
+    {
+      "midi": 86,
+      "voice": 3,
+      "member": 176,
+      "position": "front felt",
+      "release_mm": 0.061401,
+      "source_mm": 0.0614029,
+      "nominal_compression_mm": 0.0613691
+    },
+    {
+      "midi": 86,
+      "voice": 3,
+      "member": 176,
+      "position": "rear felt",
+      "release_mm": 0.0614043,
+      "source_mm": 0.0614063,
+      "nominal_compression_mm": 0.0613689
+    },
+    {
+      "midi": 87,
+      "voice": 1,
+      "member": 177,
+      "position": "front felt",
+      "release_mm": 0.0606824,
+      "source_mm": 0.0606846,
+      "nominal_compression_mm": 0.0606465
+    },
+    {
+      "midi": 87,
+      "voice": 1,
+      "member": 177,
+      "position": "rear felt",
+      "release_mm": 0.0606916,
+      "source_mm": 0.0606936,
+      "nominal_compression_mm": 0.060645
+    },
+    {
+      "midi": 87,
+      "voice": 2,
+      "member": 178,
+      "position": "front felt",
+      "release_mm": 0.0610117,
+      "source_mm": 0.0610138,
+      "nominal_compression_mm": 0.0610039
+    },
+    {
+      "midi": 87,
+      "voice": 2,
+      "member": 178,
+      "position": "rear felt",
+      "release_mm": 0.061029,
+      "source_mm": 0.061031,
+      "nominal_compression_mm": 0.0610024
+    },
+    {
+      "midi": 87,
+      "voice": 3,
+      "member": 179,
+      "position": "front felt",
+      "release_mm": 0.061392,
+      "source_mm": 0.0613941,
+      "nominal_compression_mm": 0.0613621
+    },
+    {
+      "midi": 87,
+      "voice": 3,
+      "member": 179,
+      "position": "rear felt",
+      "release_mm": 0.0614029,
+      "source_mm": 0.0614049,
+      "nominal_compression_mm": 0.0613607
+    },
+    {
+      "midi": 88,
+      "voice": 1,
+      "member": 180,
+      "position": "front felt",
+      "release_mm": 0.0606665,
+      "source_mm": 0.0606686,
+      "nominal_compression_mm": 0.0606555
+    },
+    {
+      "midi": 88,
+      "voice": 1,
+      "member": 180,
+      "position": "rear felt",
+      "release_mm": 0.0606806,
+      "source_mm": 0.0606824,
+      "nominal_compression_mm": 0.0606611
+    },
+    {
+      "midi": 88,
+      "voice": 2,
+      "member": 181,
+      "position": "front felt",
+      "release_mm": 0.0610357,
+      "source_mm": 0.0610377,
+      "nominal_compression_mm": 0.061
+    },
+    {
+      "midi": 88,
+      "voice": 2,
+      "member": 181,
+      "position": "rear felt",
+      "release_mm": 0.0610428,
+      "source_mm": 0.0610449,
+      "nominal_compression_mm": 0.0610057
+    },
+    {
+      "midi": 88,
+      "voice": 3,
+      "member": 182,
+      "position": "front felt",
+      "release_mm": 0.0613457,
+      "source_mm": 0.0613478,
+      "nominal_compression_mm": 0.0613438
+    },
+    {
+      "midi": 88,
+      "voice": 3,
+      "member": 182,
+      "position": "rear felt",
+      "release_mm": 0.061363,
+      "source_mm": 0.0613648,
+      "nominal_compression_mm": 0.0613495
+    },
+    {
+      "midi": 89,
+      "voice": 1,
+      "member": 183,
+      "position": "front felt",
+      "release_mm": 0.0606832,
+      "source_mm": 0.0606852,
+      "nominal_compression_mm": 0.0606654
+    },
+    {
+      "midi": 89,
+      "voice": 1,
+      "member": 183,
+      "position": "rear felt",
+      "release_mm": 0.0607085,
+      "source_mm": 0.0607105,
+      "nominal_compression_mm": 0.0606792
+    },
+    {
+      "midi": 89,
+      "voice": 2,
+      "member": 184,
+      "position": "front felt",
+      "release_mm": 0.0610343,
+      "source_mm": 0.0610363,
+      "nominal_compression_mm": 0.0609929
+    },
+    {
+      "midi": 89,
+      "voice": 2,
+      "member": 184,
+      "position": "rear felt",
+      "release_mm": 0.0610523,
+      "source_mm": 0.0610544,
+      "nominal_compression_mm": 0.0610067
+    },
+    {
+      "midi": 89,
+      "voice": 3,
+      "member": 185,
+      "position": "front felt",
+      "release_mm": 0.0613268,
+      "source_mm": 0.0613288,
+      "nominal_compression_mm": 0.0613212
+    },
+    {
+      "midi": 89,
+      "voice": 3,
+      "member": 185,
+      "position": "rear felt",
+      "release_mm": 0.0613559,
+      "source_mm": 0.0613579,
+      "nominal_compression_mm": 0.0613351
+    },
+    {
+      "midi": 90,
+      "voice": 1,
+      "member": 186,
+      "position": "front felt",
+      "release_mm": 0.0607421,
+      "source_mm": 0.060744,
+      "nominal_compression_mm": 0.060691
+    },
+    {
+      "midi": 90,
+      "voice": 1,
+      "member": 186,
+      "position": "rear felt",
+      "release_mm": 0.0607517,
+      "source_mm": 0.0607538,
+      "nominal_compression_mm": 0.0606939
+    },
+    {
+      "midi": 90,
+      "voice": 2,
+      "member": 187,
+      "position": "front felt",
+      "release_mm": 0.0610309,
+      "source_mm": 0.0610328,
+      "nominal_compression_mm": 0.0609991
+    },
+    {
+      "midi": 90,
+      "voice": 2,
+      "member": 187,
+      "position": "rear felt",
+      "release_mm": 0.0610471,
+      "source_mm": 0.0610491,
+      "nominal_compression_mm": 0.0610021
+    },
+    {
+      "midi": 90,
+      "voice": 3,
+      "member": 188,
+      "position": "front felt",
+      "release_mm": 0.0613238,
+      "source_mm": 0.0613257,
+      "nominal_compression_mm": 0.0613073
+    },
+    {
+      "midi": 90,
+      "voice": 3,
+      "member": 188,
+      "position": "rear felt",
+      "release_mm": 0.0613453,
+      "source_mm": 0.0613472,
+      "nominal_compression_mm": 0.0613113
+    },
+    {
+      "midi": 91,
+      "voice": 1,
+      "member": 189,
+      "position": "front felt",
+      "release_mm": 0.0607124,
+      "source_mm": 0.0607143,
+      "nominal_compression_mm": 0.060733
+    },
+    {
+      "midi": 91,
+      "voice": 1,
+      "member": 189,
+      "position": "rear felt",
+      "release_mm": 0.0607405,
+      "source_mm": 0.0607425,
+      "nominal_compression_mm": 0.0607366
+    },
+    {
+      "midi": 91,
+      "voice": 2,
+      "member": 190,
+      "position": "front felt",
+      "release_mm": 0.0609885,
+      "source_mm": 0.0609904,
+      "nominal_compression_mm": 0.0609985
+    },
+    {
+      "midi": 91,
+      "voice": 2,
+      "member": 190,
+      "position": "rear felt",
+      "release_mm": 0.061012,
+      "source_mm": 0.061014,
+      "nominal_compression_mm": 0.0610013
+    },
+    {
+      "midi": 91,
+      "voice": 3,
+      "member": 191,
+      "position": "front felt",
+      "release_mm": 0.0612646,
+      "source_mm": 0.0612666,
+      "nominal_compression_mm": 0.0612631
+    },
+    {
+      "midi": 91,
+      "voice": 3,
+      "member": 191,
+      "position": "rear felt",
+      "release_mm": 0.0612835,
+      "source_mm": 0.0612856,
+      "nominal_compression_mm": 0.0612669
+    }
+  ]
+}
